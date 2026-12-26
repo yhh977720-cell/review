@@ -1,0 +1,2379 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>陕西延安初三物理（苏科版九上）期末复习全攻略</title>
+  <style>
+    :root {
+      --bg: #f4f6fa;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --ink: #0f172a;
+      --ink-secondary: #334155;
+      --ink-muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #1d4ed8;
+      --primary-light: #eff6ff;
+      --primary-dark: #1e3a8a;
+      --p3-bg: #fef2f2;
+      --p3-border: #fecaca;
+      --p3-text: #b91c1c;
+      --p2-bg: #fff7ed;
+      --p2-border: #fed7aa;
+      --p2-text: #c2410c;
+      --p1-bg: #f0f9ff;
+      --p1-border: #bae6fd;
+      --p1-text: #0369a1;
+      --trap-bg: #fffbeb;
+      --trap-border: #f59e0b;
+      --trap-text: #92400e;
+      --exp-bg: #f0fdf4;
+      --exp-border: #22c55e;
+      --exp-text: #166534;
+      --adv-bg: #faf5ff;
+      --adv-border: #a855f7;
+      --adv-text: #6b21a8;
+      --radius: 14px;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+      --sidebar-w: 278px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.72;
+      font-size: 15px;
+    }
+
+    /* Top Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #1d4ed8, #0ea5e9);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .brand small {
+      display: block;
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-weight: 400;
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .btn:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-light); }
+    .btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .btn-primary:hover { background: var(--primary-dark); color: #fff; }
+
+    /* Layout */
+    .layout {
+      max-width: 1360px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+      gap: 24px;
+      padding: 20px;
+      align-items: start;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      position: sticky;
+      top: 72px;
+      max-height: calc(100vh - 92px);
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .progress-box {
+      background: linear-gradient(135deg, #eff6ff, #f0f9ff);
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 14px;
+    }
+
+    .progress-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 7px;
+    }
+
+    .progress-track {
+      height: 8px;
+      background: #dbeafe;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #2563eb, #06b6d4);
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+
+    .nav-group { margin-bottom: 12px; }
+    .nav-group-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      letter-spacing: 0.03em;
+      padding: 4px 8px;
+      margin-bottom: 3px;
+    }
+
+    .nav-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 9px;
+      border-radius: 8px;
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-size: 13px;
+      transition: background 0.15s;
+      gap: 6px;
+    }
+
+    .nav-link:hover { background: var(--primary-light); color: var(--primary); }
+    .nav-link.done { color: #15803d; }
+    .nav-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .dot-p3 { background: #dc2626; }
+    .dot-p2 { background: #ea580c; }
+    .dot-p1 { background: #0284c7; }
+
+    /* Main Content */
+    .main { display: flex; flex-direction: column; gap: 22px; min-width: 0; }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 55%, #0284c7 100%);
+      color: #fff;
+      border-radius: 18px;
+      padding: 26px 28px;
+      box-shadow: 0 10px 26px rgba(29, 78, 216, 0.18);
+    }
+
+    .hero-badges { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+    .hero-badge {
+      font-size: 12px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-weight: 600;
+    }
+
+    .hero h2 { font-size: 24px; font-weight: 800; margin-bottom: 8px; letter-spacing: -0.01em; }
+    .hero p { font-size: 14px; opacity: 0.93; max-width: 780px; }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .stat-card {
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 12px;
+      padding: 11px 14px;
+    }
+    .stat-card .num { font-size: 20px; font-weight: 800; }
+    .stat-card .lbl { font-size: 12px; opacity: 0.88; }
+
+    /* Filter Bar */
+    .filter-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow);
+    }
+
+    .filter-group { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .filter-label { font-size: 13px; font-weight: 700; color: var(--ink-muted); margin-right: 4px; }
+
+    .search-input {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 13px;
+      min-width: 210px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12); }
+
+    /* Exam Strategy Strip */
+    .legend-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .legend-item {
+      border-radius: 12px;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .legend-item.l-p3 { background: var(--p3-bg); border-color: var(--p3-border); }
+    .legend-item.l-p2 { background: var(--p2-bg); border-color: var(--p2-border); }
+    .legend-item.l-p1 { background: var(--p1-bg); border-color: var(--p1-border); }
+    .legend-item strong { display: block; font-size: 14px; margin-bottom: 3px; }
+    .legend-item span { font-size: 12.5px; color: var(--ink-secondary); }
+
+    /* Chapter Section */
+    .chapter-section {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .chapter-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 14px 18px;
+      background: var(--surface);
+      border-left: 5px solid var(--primary);
+      border-radius: 12px;
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .chapter-header h3 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .chapter-meta {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      background: var(--surface-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    /* Topic Card */
+    .topic-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+      transition: border-color 0.2s;
+    }
+
+    .topic-card.mastered {
+      border-color: #86efac;
+      background: linear-gradient(to bottom, #ffffff, #f7fee7);
+    }
+
+    .topic-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed var(--border);
+      flex-wrap: wrap;
+    }
+
+    .topic-title-wrap { display: flex; flex-direction: column; gap: 6px; }
+    .topic-title-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .topic-title { font-size: 17px; font-weight: 800; color: var(--ink); }
+
+    .folder-tag {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      background: #f1f5f9;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .priority-badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .badge-p3 { background: var(--p3-bg); color: var(--p3-text); border: 1px solid var(--p3-border); }
+    .badge-p2 { background: var(--p2-bg); color: var(--p2-text); border: 1px solid var(--p2-border); }
+    .badge-p1 { background: var(--p1-bg); color: var(--p1-text); border: 1px solid var(--p1-border); }
+
+    .master-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      user-select: none;
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+    .master-check input { width: 15px; height: 15px; accent-color: #16a34a; cursor: pointer; }
+
+    /* Content Grids & Callouts */
+    .kp-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .kp-grid.single { grid-template-columns: 1fr; }
+
+    .kp-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+    }
+
+    .kp-box h4 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 7px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .kp-box ul, .callout ul {
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .kp-box li strong, .callout li strong { color: var(--ink); }
+
+    /* Formula Strip */
+    .formula-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 12px 0;
+    }
+
+    .formula-pill {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+      padding: 8px 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+    }
+
+    .formula-math {
+      font-family: "Cambria Math", "Times New Roman", Georgia, serif;
+      font-size: 16px;
+      font-weight: 700;
+      color: #1e3a8a;
+      letter-spacing: 0.02em;
+    }
+
+    .formula-note {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .frac {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: middle;
+      margin: 0 3px;
+      line-height: 1.1;
+      font-size: 0.9em;
+    }
+    .frac .num { border-bottom: 1.5px solid currentColor; padding: 0 3px 1px; }
+    .frac .den { padding: 1px 3px 0; }
+
+    /* Callouts */
+    .callout {
+      border-radius: 10px;
+      padding: 12px 15px;
+      margin-top: 12px;
+      font-size: 13.8px;
+    }
+
+    .callout-title {
+      font-weight: 800;
+      font-size: 13.5px;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .callout-trap {
+      background: var(--trap-bg);
+      border: 1px solid #fde68a;
+      border-left: 4px solid var(--trap-border);
+      color: var(--trap-text);
+    }
+
+    .callout-exp {
+      background: var(--exp-bg);
+      border: 1px solid #bbf7d0;
+      border-left: 4px solid var(--exp-border);
+      color: var(--exp-text);
+    }
+
+    .callout-adv {
+      background: var(--adv-bg);
+      border: 1px solid #e9d5ff;
+      border-left: 4px solid var(--adv-border);
+      color: var(--adv-text);
+    }
+
+    /* Tables */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 13.5px;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .data-table th {
+      background: #f1f5f9;
+      color: var(--ink);
+      font-weight: 700;
+      text-align: left;
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .data-table td {
+      padding: 8px 12px;
+      border-bottom: 1px solid var(--border);
+      color: var(--ink-secondary);
+      vertical-align: top;
+    }
+    .data-table tr:last-child td { border-bottom: none; }
+
+    /* SVG Diagram Container */
+    .diagram-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      margin: 12px 0;
+      text-align: center;
+    }
+    .diagram-box svg { max-width: 100%; height: auto; }
+    .diagram-caption {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      margin-top: 6px;
+      font-weight: 600;
+    }
+
+    /* Cloze / Memorize Mode */
+    .cloze {
+      background: rgba(37, 99, 235, 0.1);
+      color: #1e3a8a;
+      padding: 0 4px;
+      border-radius: 4px;
+      font-weight: 700;
+      transition: all 0.2s;
+    }
+
+    body.memo-mode .cloze {
+      background: #1e293b;
+      color: transparent;
+      cursor: pointer;
+      user-select: none;
+      border-bottom: 2px dashed #94a3b8;
+    }
+    body.memo-mode .cloze.revealed {
+      background: #dcfce7;
+      color: #166534;
+      border-bottom: none;
+    }
+
+    /* Formula Reference Section */
+    .formula-sheet-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .formula-group {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .formula-group h4 {
+      font-size: 14.5px;
+      color: var(--primary-dark);
+      margin-bottom: 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* Interactive Quiz */
+    .quiz-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .quiz-item {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 16px;
+      margin-bottom: 14px;
+      background: var(--surface-soft);
+    }
+
+    .quiz-q { font-weight: 700; margin-bottom: 10px; color: var(--ink); font-size: 14.5px; }
+    .quiz-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .quiz-opt {
+      text-align: left;
+      padding: 9px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      cursor: pointer;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      transition: all 0.15s;
+    }
+    .quiz-opt:hover { border-color: var(--primary); background: var(--primary-light); }
+    .quiz-opt.correct { background: #dcfce7; border-color: #22c55e; color: #166534; font-weight: 700; }
+    .quiz-opt.wrong { background: #fee2e2; border-color: #ef4444; color: #991b1b; }
+    .quiz-exp {
+      display: none;
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: #eff6ff;
+      border-left: 3px solid var(--primary);
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+    .quiz-exp.show { display: block; }
+
+    .hidden-card { display: none !important; }
+
+    footer {
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 13px;
+      padding: 24px 0 36px;
+    }
+
+    @media (max-width: 980px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { position: static; max-height: none; }
+      .kp-grid, .formula-sheet-grid, .legend-grid, .hero-stats, .quiz-options { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      .topbar, .sidebar, .filter-bar, .master-check, .no-print { display: none !important; }
+      body { background: #fff; font-size: 12.5px; }
+      .layout { display: block; padding: 0; max-width: 100%; }
+      .topic-card, .chapter-header, .formula-group { break-inside: avoid; box-shadow: none; border-color: #cbd5e1; }
+      .hero { background: #1e3a8a !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">物</div>
+      <div>
+        <h1>陕西延安初三物理 · 期末复习全攻略</h1>
+        <small>苏科版九年级上册（全51节目录 · 基础 + 提高 · 考前冲刺版）</small>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="btn" id="btnMemo" title="隐藏重点关键词，点击翻开自测">🧠 背诵挖空模式</button>
+      <a class="btn" href="#formula-sheet">📐 公式速查表</a>
+      <a class="btn" href="#quiz-section">📝 期末易错自测</a>
+      <button class="btn btn-primary" onclick="window.print()">🖨️ 打印 / 存为PDF</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="progress-box">
+        <div class="progress-head">
+          <span>📈 复习掌握进度</span>
+          <span id="progressText">0 / 20</span>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+
+      <nav id="sideNav">
+        <div class="nav-group">
+          <div class="nav-group-title">一、第十一章 简单机械和功 (01-12)</div>
+          <a class="nav-link" href="#t-lever"><span>1. 杠杆与平衡条件</span><span class="nav-dot dot-p3"></span></a>
+          <a class="nav-link" href="#t-pulley"><span>2. 滑轮与滑轮组</span><span class="nav-dot dot-p3"></span></a>
+          <a class="nav-link" href="#t-work"><span>3. 功</span><span class="nav-dot dot-p2"></span></a>
+          <a class="nav-link" href="#t-power"><span>4. 功率</span><span class="nav-dot dot-p2"></span></a>
+          <a class="nav-link" href="#t-eff"><span>5. 机械效率</span><span class="nav-dot dot-p3"></span></a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-group-title">二、第十二章 机械能和内能 (13-21)</div>
+          <a class="nav-link" href="#t-mech"><span>6. 动能、势能、机械能</span><span class="nav-dot dot-p2"></span></a>
+          <a class="nav-link" href="#t-internal"><span>7. 内能与热传递</span><span class="nav-dot dot-p3"></span></a>
+          <a class="nav-link" href="#t-heat"><span>8. 比热容与热量计算</span><span class="nav-dot dot-p3"></span></a>
+          <a class="nav-link" href="#t-engine"><span>9. 机械能与内能转化·热机</span><span class="nav-dot dot-p3"></span></a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-group-title">三、第十三章 电路初探 (22-30)</div>
+          <a class="nav-link" href="#t-circuit"><span>10. 初识家用电器和电路</span><span class="nav-dot dot-p1"></span></a>
+          <a class="nav-link" href="#t-series"><span>11. 电路连接的基本方式</span><span class="nav-dot dot-p2"></span></a>
+          <a class="nav-link" href="#t-current"><span>12. 电流测量与串并联规律</span><span class="nav-dot dot-p2"></span></a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-group-title">四、电压与电阻 (31-38)</div>
+          <a class="nav-link" href="#t-voltage"><span>13. 电压与串并联电压规律</span><span class="nav-dot dot-p3"></span></a>
+          <a class="nav-link" href="#t-resistor"><span>14. 电阻与滑动变阻器</span><span class="nav-dot dot-p2"></span></a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-group-title">五、第十四章 欧姆定律 (39-44)</div>
+          <a class="nav-link" href="#t-ohm"><span>15. 欧姆定律及实验探究</span><span class="nav-dot dot-p3"></span></a>
+          <a class="nav-link" href="#t-measure-r"><span>16. 伏安法测电阻与特殊法</span><span class="nav-dot dot-p3"></span></a>
+          <a class="nav-link" href="#t-ohm-app"><span>17. 欧姆定律综合·动态电路</span><span class="nav-dot dot-p3"></span></a>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-group-title">六、第十五章 电功和电热 (45-51)</div>
+          <a class="nav-link" href="#t-elecwork"><span>18. 电能表与电功</span><span class="nav-dot dot-p2"></span></a>
+          <a class="nav-link" href="#t-elecpower"><span>19. 电功率·多挡位压轴</span><span class="nav-dot dot-p3"></span></a>
+          <a class="nav-link" href="#t-joule"><span>20. 焦耳定律与安全用电</span><span class="nav-dot dot-p3"></span></a>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <!-- Hero Banner -->
+      <section class="hero">
+        <div class="hero-badges">
+          <span class="hero-badge">陕西省延安市 · 初三期末专用</span>
+          <span class="hero-badge">苏科版九年级上册</span>
+          <span class="hero-badge">覆盖 01–51 全部课时</span>
+        </div>
+        <h2>初三物理期末考前系统复习讲义</h2>
+        <p>紧扣陕西中考与延安期末命题规律：把整学期「简单机械和功」「机械能和内能」「电路与欧姆定律」「电功和电热」划分为 20 个核心专题，按 <strong>🔴核心必考 / 🟠重点掌握 / 🔵基础了解</strong> 三级标注重点，兼顾<strong>【基础】保分</strong>与<strong>【提高】拉分压轴</strong>。</p>
+        <div class="hero-stats">
+          <div class="stat-card"><div class="num">6 大模块</div><div class="lbl">完整对应 51 节课时</div></div>
+          <div class="stat-card"><div class="num">11 个必考</div><div class="lbl">🔴 高频压轴/实验专题</div></div>
+          <div class="stat-card"><div class="num">8 大核心实验</div><div class="lbl">控制变量/转换法全梳理</div></div>
+          <div class="stat-card"><div class="num">12 道精选</div><div class="lbl">延安期末高频易错自测</div></div>
+        </div>
+      </section>
+
+      <!-- Priority Legend -->
+      <section class="legend-grid">
+        <div class="legend-item l-p3">
+          <strong style="color: var(--p3-text);">🔴 核心必考（★★★ · 占分约60%）</strong>
+          <span>期末计算大题、实验探究题、压轴选择题主阵地，公式与解题套路必须滚瓜烂熟。</span>
+        </div>
+        <div class="legend-item l-p2">
+          <strong style="color: var(--p2-text);">🟠 重点掌握（★★☆ · 占分约30%）</strong>
+          <span>填空、作图、基础选择高频考点，是拿高分的基石，力争一分不丢。</span>
+        </div>
+        <div class="legend-item l-p1">
+          <strong style="color: var(--p1-text);">🔵 基础了解（★☆☆ · 占分约10%）</strong>
+          <span>基本概念与生活常识，考前通读一遍即可轻松拿下送分题。</span>
+        </div>
+      </section>
+
+      <!-- Filter & Search Bar -->
+      <section class="filter-bar">
+        <div class="filter-group">
+          <span class="filter-label">筛选重点：</span>
+          <button class="btn active" data-filter="all">全部专题</button>
+          <button class="btn" data-filter="p3">🔴 仅看核心必考</button>
+          <button class="btn" data-filter="p2">🟠 重点掌握</button>
+          <button class="btn" data-filter="p1">🔵 基础了解</button>
+          <button class="btn" data-filter="exp">🧪 含必考实验</button>
+          <button class="btn" data-filter="adv">🚀 含提高压轴</button>
+        </div>
+        <input type="text" class="search-input" id="searchInput" placeholder="搜索关键词（如：滑轮、比热容、短路）..." />
+      </section>
+
+      <!-- ==================== CHAPTER 11 ==================== -->
+      <section class="chapter-section" id="ch11">
+        <div class="chapter-header">
+          <h3>第一模块 · 第十一章 简单机械和功</h3>
+          <span class="chapter-meta">对应目录：01–12 节 ｜ 预计期末分值：15–18 分</span>
+        </div>
+
+        <!-- Topic 1: Lever -->
+        <article class="topic-card" id="t-lever" data-priority="p3" data-tags="exp adv 杠杆 力臂 平衡条件 最小动力">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p3">🔴 核心必考 ★★★</span>
+                <span class="topic-title">1. 杠杆与杠杆平衡条件</span>
+                <span class="folder-tag">01【基础】/ 02【提高】杠杆</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-lever" /> 已掌握</label>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>📌 基础核心知识（必背）</h4>
+              <ul>
+                <li><strong>杠杆五要素</strong>：支点 O、动力 F<sub>1</sub>、阻力 F<sub>2</sub>、动力臂 l<sub>1</sub>、阻力臂 l<sub>2</sub>。</li>
+                <li><strong>力臂的定义</strong>：从<span class="cloze">支点 O 到力的作用线的垂直距离</span>（不是支点到作用点的距离！）。</li>
+                <li><strong>画力臂三步口诀</strong>：① 找支点 O；② 延长力的作用线（虚线）；③ 过支点作垂线，标垂足和大括号。</li>
+                <li><strong>杠杆平衡状态</strong>：杠杆处于<span class="cloze">静止</span>或<span class="cloze">匀速转动</span>状态。</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>⚖️ 三类杠杆的判定与应用</h4>
+              <ul>
+                <li><strong>省力杠杆</strong>（l<sub>1</sub> &gt; l<sub>2</sub>，F<sub>1</sub> &lt; F<sub>2</sub>）：省力费距离。例：<span class="cloze">撬棒、起子、羊角锤、钢丝钳、核桃夹</span>。</li>
+                <li><strong>费力杠杆</strong>（l<sub>1</sub> &lt; l<sub>2</sub>，F<sub>1</sub> &gt; F<sub>2</sub>）：费力省距离。例：<span class="cloze">镊子、筷子、钓鱼竿、船桨、理发剪、食品夹</span>。</li>
+                <li><strong>等臂杠杆</strong>（l<sub>1</sub> = l<sub>2</sub>，F<sub>1</sub> = F<sub>2</sub>）：不省力不费力。例：<span class="cloze">天平、定滑轮、跷跷板</span>。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="formula-bar">
+            <div class="formula-pill">
+              <span class="formula-math">F<sub>1</sub> · l<sub>1</sub> = F<sub>2</sub> · l<sub>2</sub></span>
+              <span class="formula-note">杠杆平衡条件（阿基米德原理），等价于 F<sub>1</sub>/F<sub>2</sub> = l<sub>2</sub>/l<sub>1</sub></span>
+            </div>
+          </div>
+
+          <div class="diagram-box">
+            <svg viewBox="0 0 600 185" width="560" aria-label="杠杆五要素与最小动力示意图">
+              <rect x="0" y="0" width="600" height="185" fill="#f8fafc" rx="8"/>
+              <!-- Left: Lever arm -->
+              <text x="150" y="22" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">力臂画法（支点到作用线的垂线段）</text>
+              <polygon points="120,130 108,152 132,152" fill="#64748b"/>
+              <line x1="90" y1="152" x2="150" y2="152" stroke="#475569" stroke-width="2"/>
+              <line x1="40" y1="130" x2="255" y2="95" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="120" cy="117" r="4.5" fill="#dc2626"/>
+              <text x="115" y="109" font-size="12" font-weight="700" fill="#dc2626">O</text>
+              <!-- F2 -->
+              <line x1="55" y1="128" x2="55" y2="168" stroke="#0284c7" stroke-width="2.5"/>
+              <polygon points="55,172 50,162 60,162" fill="#0284c7"/>
+              <text x="36" y="164" font-size="12" font-weight="700" fill="#0284c7">F₂</text>
+              <!-- l2 -->
+              <line x1="55" y1="117" x2="120" y2="117" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="4,3"/>
+              <line x1="55" y1="117" x2="55" y2="128" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="3,2"/>
+              <text x="82" y="112" font-size="12" font-weight="700" fill="#0284c7">l₂</text>
+              <!-- F1 diagonal -->
+              <line x1="238" y1="98" x2="270" y2="42" stroke="#dc2626" stroke-width="2.5"/>
+              <polygon points="272,38 263,45 271,49" fill="#dc2626"/>
+              <text x="275" y="50" font-size="12" font-weight="700" fill="#dc2626">F₁</text>
+              <!-- extension & perpendicular l1 -->
+              <line x1="238" y1="98" x2="205" y2="155" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3"/>
+              <line x1="120" y1="117" x2="213" y2="142" stroke="#16a34a" stroke-width="2" stroke-dasharray="4,3"/>
+              <text x="165" y="148" font-size="12" font-weight="700" fill="#16a34a">l₁（垂直作用线）</text>
+
+              <!-- Divider -->
+              <line x1="310" y1="18" x2="310" y2="168" stroke="#cbd5e1" stroke-dasharray="4,4"/>
+
+              <!-- Right: Min force -->
+              <text x="455" y="22" font-size="13" font-weight="700" fill="#6b21a8" text-anchor="middle">【提高必考】最小动力 Fmin 画法</text>
+              <polygon points="355,130 345,148 365,148" fill="#64748b"/>
+              <line x1="355" y1="130" x2="495" y2="130" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/>
+              <line x1="495" y1="130" x2="540" y2="85" stroke="#0f172a" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="355" cy="130" r="4.5" fill="#dc2626"/>
+              <text x="342" y="124" font-size="12" font-weight="700" fill="#dc2626">O</text>
+              <circle cx="540" cy="85" r="4" fill="#7c3aed"/>
+              <text x="547" y="90" font-size="12" font-weight="700" fill="#7c3aed">A(最远点)</text>
+              <!-- Max arm OA -->
+              <line x1="355" y1="130" x2="540" y2="85" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5,3"/>
+              <text x="448" y="100" font-size="11.5" font-weight="700" fill="#7c3aed">最长力臂 lmax = OA</text>
+              <!-- Fmin perpendicular to OA -->
+              <line x1="540" y1="85" x2="528" y2="38" stroke="#dc2626" stroke-width="2.5"/>
+              <polygon points="527,33 524,44 534,42" fill="#dc2626"/>
+              <text x="536" y="45" font-size="12" font-weight="700" fill="#dc2626">Fmin ⊥ OA</text>
+              <text x="455" y="168" font-size="11.5" fill="#475569" text-anchor="middle">口诀：连最远点作最大力臂，力与最大力臂垂直！</text>
+            </svg>
+            <div class="diagram-caption">图1-1 杠杆力臂标准作图与“最小动力”破题套路（陕西期末作图题超高频）</div>
+          </div>
+
+          <div class="callout callout-exp">
+            <div class="callout-title">🧪 必考实验：探究杠杆的平衡条件</div>
+            <ul>
+              <li><strong>调水平平衡（左高左调，右高右调）</strong>：实验前调节平衡螺母使杠杆在水平位置平衡，目的：① <span class="cloze">消除杠杆自重对实验的影响</span>；② <span class="cloze">便于直接从杠杆上读出力臂大小</span>。</li>
+              <li><strong>实验过程中</strong>：绝对不能再调节平衡螺母！只能增减钩码或移动钩码位置。</li>
+              <li><strong>改用弹簧测力计斜拉时</strong>：拉力的力臂变小，因此测力计示数<span class="cloze">变大</span>。</li>
+              <li><strong>多次实验目的</strong>：改变钩码数量和位置测多组数据，是为了<span class="cloze">避免偶然性，寻找普遍规律</span>（不是求平均值！）。</li>
+            </ul>
+          </div>
+
+          <div class="callout callout-adv">
+            <div class="callout-title">🚀 【提高】压轴高频：最小动力 &amp; 动态杠杆</div>
+            <ul>
+              <li><strong>最小动力 F<sub>min</sub></strong>：阻力×阻力臂一定时，动力臂最长则动力最小 → 找杠杆上离支点 O 最远的点 A，连线 OA 即为最长力臂，过 A 作垂直于 OA 且能使杠杆平衡的力。</li>
+              <li><strong>动态杠杆（重物缓慢抬起）</strong>：① 若拉力始终<strong>竖直向上</strong>，由相似三角形得 l<sub>1</sub>/l<sub>2</sub> 不变，故拉力 F <strong>大小不变</strong>；② 若拉力始终<strong>垂直于杠杆</strong>，l<sub>1</sub> 不变，而水平抬升时阻力臂 l<sub>2</sub> 先变大（若在水平以下）后变小（过水平位置后），故 F 随 l<sub>2</sub> 同步变化。</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Topic 2: Pulley -->
+        <article class="topic-card" id="t-pulley" data-priority="p3" data-tags="adv 滑轮 定滑轮 动滑轮 滑轮组 绕线">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p3">🔴 核心必考 ★★★</span>
+                <span class="topic-title">2. 滑轮与滑轮组</span>
+                <span class="folder-tag">03【基础】/ 04【提高】滑轮</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-pulley" /> 已掌握</label>
+          </div>
+
+          <table class="data-table">
+            <thead>
+              <tr><th>类型</th><th>实质</th><th>受力特点（不计绳重与摩擦）</th><th>距离关系</th><th>主要作用</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>定滑轮</strong></td><td>等臂杠杆</td><td>F = G</td><td>s = h</td><td>不省力，可<span class="cloze">改变力的方向</span></td></tr>
+              <tr><td><strong>动滑轮</strong></td><td>动力臂为阻力臂 2 倍的省力杠杆</td><td>F = (G<sub>物</sub> + G<sub>动</sub>) / 2</td><td>s = 2h</td><td>省一半力，但费一倍距离，不改方向</td></tr>
+              <tr><td><strong>滑轮组</strong></td><td>定滑轮 + 动滑轮组合</td><td>F = (G<sub>物</sub> + G<sub>动</sub>) / n</td><td>s = nh，v<sub>绳</sub> = n·v<sub>物</sub></td><td>既可省力，又可改变力的方向</td></tr>
+            </tbody>
+          </table>
+
+          <div class="diagram-box">
+            <svg viewBox="0 0 600 175" width="540" aria-label="滑轮组n=2与n=3绕线法">
+              <rect x="0" y="0" width="600" height="175" fill="#f8fafc" rx="8"/>
+              <!-- n=2 -->
+              <text x="150" y="20" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">偶定：n = 2（绳端系在定滑轮挂钩）</text>
+              <line x1="90" y1="30" x2="210" y2="30" stroke="#334155" stroke-width="4"/>
+              <line x1="150" y1="30" x2="150" y2="48" stroke="#334155" stroke-width="2"/>
+              <circle cx="150" cy="60" r="15" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+              <circle cx="150" cy="60" r="3" fill="#334155"/>
+              <circle cx="150" cy="112" r="15" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+              <circle cx="150" cy="112" r="3" fill="#1d4ed8"/>
+              <!-- rope n=2 -->
+              <path d="M 150 75 L 135 112 A 15 15 0 0 0 165 112 L 165 60 A 15 15 0 0 0 135 60 L 118 115" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+              <polygon points="116,120 114,110 123,113" fill="#dc2626"/>
+              <text x="103" y="112" font-size="12" font-weight="700" fill="#dc2626">F</text>
+              <rect x="135" y="138" width="30" height="24" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+              <line x1="150" y1="127" x2="150" y2="138" stroke="#334155" stroke-width="2"/>
+              <text x="150" y="155" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">G</text>
+              <text x="200" y="95" font-size="11.5" fill="#1d4ed8">动滑轮上</text>
+              <text x="200" y="110" font-size="11.5" font-weight="700" fill="#1d4ed8">2 段绳</text>
+
+              <line x1="300" y1="15" x2="300" y2="162" stroke="#cbd5e1" stroke-dasharray="4,4"/>
+
+              <!-- n=3 -->
+              <text x="450" y="20" font-size="13" font-weight="700" fill="#6b21a8" text-anchor="middle">奇动：n = 3（绳端系在动滑轮挂钩）</text>
+              <line x1="390" y1="30" x2="510" y2="30" stroke="#334155" stroke-width="4"/>
+              <line x1="450" y1="30" x2="450" y2="48" stroke="#334155" stroke-width="2"/>
+              <circle cx="450" cy="60" r="15" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+              <circle cx="450" cy="60" r="3" fill="#334155"/>
+              <circle cx="450" cy="112" r="15" fill="#ddd6fe" stroke="#6b21a8" stroke-width="2"/>
+              <circle cx="450" cy="112" r="3" fill="#6b21a8"/>
+              <!-- rope n=3 -->
+              <path d="M 450 97 L 435 60 A 15 15 0 0 1 465 60 L 465 112 A 15 15 0 0 1 435 112 L 420 55" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+              <polygon points="419,49 415,59 425,57" fill="#dc2626"/>
+              <text x="405" y="58" font-size="12" font-weight="700" fill="#dc2626">F</text>
+              <rect x="435" y="138" width="30" height="24" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+              <line x1="450" y1="127" x2="450" y2="138" stroke="#334155" stroke-width="2"/>
+              <text x="450" y="155" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">G</text>
+              <text x="500" y="95" font-size="11.5" fill="#6b21a8">动滑轮上</text>
+              <text x="500" y="110" font-size="11.5" font-weight="700" fill="#6b21a8">3 段绳</text>
+            </svg>
+            <div class="diagram-caption">图1-2 滑轮组绕线口诀：“奇动偶定”——n 为奇数从动滑轮挂钩绕起，偶数从定滑轮挂钩绕起</div>
+          </div>
+
+          <div class="callout callout-trap">
+            <div class="callout-title">⚠️ 易错警报（高频失分点）</div>
+            <ul>
+              <li><strong>数 n 只数直接连在动滑轮上的绳子段数</strong>！若自由端向下拉，最后绕过定滑轮的那一段<strong>不算</strong>入 n！</li>
+              <li><strong>水平拉动物体时的滑轮组</strong>：此时克服的是地面摩擦力 f（不是物重 G！），不计滑轮摩擦与绳重时：<span class="cloze">F = f / n</span>，s<sub>绳</sub> = n · s<sub>物</sub>，与动滑轮自重无关！</li>
+              <li><strong>倒挂动滑轮</strong>（力作用在动滑轮轴上）：此时反而是<span class="cloze">费力省距离</span>（F = 2G + G<sub>动</sub>，s = h/2）！</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Topic 3: Work -->
+        <article class="topic-card" id="t-work" data-priority="p2" data-tags="功 做功 W=Fs">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p2">🟠 重点掌握 ★★☆</span>
+                <span class="topic-title">3. 功（W）</span>
+                <span class="folder-tag">05【基础】/ 06【提高】功</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-work" /> 已掌握</label>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>📌 做功的两个必要因素</h4>
+              <ul>
+                <li>① 作用在物体上的<strong>力 F</strong>；</li>
+                <li>② 物体在<strong>力的方向上</strong>通过的<strong>距离 s</strong>（二者缺一不可）。</li>
+                <li><strong>单位</strong>：焦耳（J），1 J = 1 N·m。估算：将两个鸡蛋举高 1 m 做功约 <span class="cloze">1 J</span>。</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>🚫 三种“劳而无功”的典型情况（必考选择）</h4>
+              <ul>
+                <li><strong>有力无距离</strong>：推车未动、搬石头未搬起、举着杠铃静止不动。</li>
+                <li><strong>有距离无力（惯性）</strong>：踢出去的足球在草地上滚动（脚对球不再做功）。</li>
+                <li><strong>力与运动方向垂直</strong>：提着水桶在水平地面匀速行走（拉力、重力都不做功）。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="formula-bar">
+            <div class="formula-pill">
+              <span class="formula-math">W = F · s</span>
+              <span class="formula-note">克服重力做功：W = G · h = mgh</span>
+            </div>
+          </div>
+
+          <div class="callout callout-trap">
+            <div class="callout-title">⚠️ 易错警报</div>
+            <ul>
+              <li>功的大小只与 F 和 s 有关，与物体是否匀速、表面是否光滑、时间长短<strong>无关</strong>！</li>
+              <li><strong>“功的原理”</strong>：使用任何机械都<strong>不省功</strong>（理想机械省力必费距离，实际机械还要多做额外功）。</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Topic 4: Power -->
+        <article class="topic-card" id="t-power" data-priority="p2" data-tags="exp adv 功率 P=W/t P=Fv">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p2">🟠 重点掌握 ★★☆</span>
+                <span class="topic-title">4. 功率（P）</span>
+                <span class="folder-tag">07【基础】/ 08【提高】功率</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-power" /> 已掌握</label>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>📌 概念与物理意义</h4>
+              <ul>
+                <li><strong>物理意义</strong>：表示物体<span class="cloze">做功快慢</span>的物理量（不是做功多少！）。</li>
+                <li><strong>单位</strong>：瓦特（W），1 W = 1 J/s；1 kW = 10<sup>3</sup> W。</li>
+                <li><strong>常见估算</strong>：中学生跳绳/上楼的功率约为 <span class="cloze">100 W ~ 200 W</span>。</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>🚗 P = Fv 的经典应用</h4>
+              <ul>
+                <li>由 P = W/t = Fs/t 得 <strong>P = F · v</strong>（注意 v 单位必须是 <span class="cloze">m/s</span>！）。</li>
+                <li><strong>汽车爬坡换低速挡</strong>：发动机最大输出功率 P 一定，减小速度 v，从而<span class="cloze">增大牵引力 F</span>。</li>
+                <li><strong>匀速行驶</strong>：牵引力 F = 阻力 f，故 P = f · v。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="formula-bar">
+            <div class="formula-pill">
+              <span class="formula-math">P = <span class="frac"><span class="num">W</span><span class="den">t</span></span> = F · v</span>
+              <span class="formula-note">1 m/s = 3.6 km/h（单位换算常设坑！）</span>
+            </div>
+          </div>
+
+          <div class="callout callout-exp">
+            <div class="callout-title">🧪 常考实验：估测人上楼的功率</div>
+            <ul>
+              <li><strong>原理</strong>：P = W/t = mgh / t。</li>
+              <li><strong>测量器材与物理量</strong>：体重秤测质量 m、卷尺测楼层高度 h、停表测时间 t。</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Topic 5: Mechanical Efficiency -->
+        <article class="topic-card" id="t-eff" data-priority="p3" data-tags="exp adv 机械效率 滑轮组 斜面">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p3">🔴 核心必考 ★★★</span>
+                <span class="topic-title">5. 机械效率（η）—— 力学压轴大题常客</span>
+                <span class="folder-tag">09【基础】/ 10【提高】机械效率 ｜ 11-12 全章复习</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-eff" /> 已掌握</label>
+          </div>
+
+          <div class="formula-bar">
+            <div class="formula-pill">
+              <span class="formula-math">η = <span class="frac"><span class="num">W<sub>有</sub></span><span class="den">W<sub>总</sub></span></span> × 100%</span>
+              <span class="formula-note">永远满足 η &lt; 100%（必有额外功）</span>
+            </div>
+            <div class="formula-pill">
+              <span class="formula-math">η<sub>滑轮</sub> = <span class="frac"><span class="num">G</span><span class="den">nF</span></span> = <span class="frac"><span class="num">G<sub>物</sub></span><span class="den">G<sub>物</sub> + G<sub>动</sub></span></span></span>
+              <span class="formula-note">后式仅限不计绳重和摩擦时！</span>
+            </div>
+            <div class="formula-pill">
+              <span class="formula-math">η<sub>斜面</sub> = <span class="frac"><span class="num">Gh</span><span class="den">Fs</span></span> = <span class="frac"><span class="num">Gh</span><span class="den">Gh + f·s</span></span></span>
+              <span class="formula-note">斜面额外功 W<sub>额</sub> = f · s（求摩擦力必用！）</span>
+            </div>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>📊 各类机械的 W<sub>有</sub> / W<sub>额</sub> / W<sub>总</sub></h4>
+              <ul>
+                <li><strong>竖直滑轮组</strong>：W<sub>有</sub> = G<sub>物</sub>h；W<sub>总</sub> = Fs = F·nh；W<sub>额</sub> = G<sub>动</sub>h + W<sub>摩擦与绳重</sub>。</li>
+                <li><strong>水平滑轮组</strong>：W<sub>有</sub> = <span class="cloze">f<sub>地</sub> · s<sub>物</sub></span>；W<sub>总</sub> = F · s<sub>绳</sub>；η = f / (nF)。</li>
+                <li><strong>斜面</strong>：W<sub>有</sub> = Gh；W<sub>总</sub> = FL；<strong>注意：斜面拉力 F ≠ 摩擦力 f</strong>！必须由 Fs = Gh + fL 算出 f = (Fs - Gh)/L。</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>🔧 提高机械效率的三大方法</h4>
+              <ul>
+                <li>① <span class="cloze">增大提升物重 G<sub>物</sub></span>（同一滑轮组，提得越重效率越高）；</li>
+                <li>② <span class="cloze">减轻动滑轮自重 G<sub>动</sub></span>；</li>
+                <li>③ <span class="cloze">加润滑油减小摩擦</span>。</li>
+                <li><strong>无关因素</strong>：与提升高度 h、绳子绕法 n（不计摩擦绳重时）、提升速度均<strong>无关</strong>！</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout callout-exp">
+            <div class="callout-title">🧪 必考实验：测量滑轮组的机械效率</div>
+            <ul>
+              <li><strong>操作要点</strong>：必须<span class="cloze">竖直向上匀速拉动</span>弹簧测力计，且在拉动过程中读数（静止时无摩擦，测得 F 偏小，η 偏大！）。</li>
+              <li><strong>可省去的器材</strong>：因为 η = Gh/(F·nh) = G/(nF)，所以没有刻度尺也能测机械效率。</li>
+            </ul>
+          </div>
+
+          <div class="callout callout-trap">
+            <div class="callout-title">⚠️ 易错警报：功率 vs 机械效率</div>
+            <ul>
+              <li><strong>功率 P 和机械效率 η 没有任何必然联系！</strong>功率大只代表做功快，不代表机械效率高；效率高也不代表做功多或省力。</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- ==================== CHAPTER 12 ==================== -->
+      <section class="chapter-section" id="ch12">
+        <div class="chapter-header">
+          <h3>第二模块 · 第十二章 机械能和内能</h3>
+          <span class="chapter-meta">对应目录：13–21 节 ｜ 预计期末分值：15–20 分</span>
+        </div>
+
+        <!-- Topic 6: Mechanical Energy -->
+        <article class="topic-card" id="t-mech" data-priority="p2" data-tags="exp 动能 势能 机械能 转化 守恒">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p2">🟠 重点掌握 ★★☆</span>
+                <span class="topic-title">6. 动能、势能、机械能</span>
+                <span class="folder-tag">13 动能 势能 机械能</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-mech" /> 已掌握</label>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>📌 三种机械能的影响因素</h4>
+              <ul>
+                <li><strong>动能</strong>：与<span class="cloze">质量 m</span> 和<span class="cloze">速度 v</span> 有关（超速比超载危害更大，因为速度对动能影响更大）。</li>
+                <li><strong>重力势能</strong>：与<span class="cloze">质量 m</span> 和<span class="cloze">被举高的高度 h</span> 有关。</li>
+                <li><strong>弹性势能</strong>：与物体的<span class="cloze">弹性形变程度</span>和材料有关。</li>
+                <li><strong>机械能</strong> = 动能 + 势能。</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>🔄 转化与守恒判断（常考情境）</h4>
+              <ul>
+                <li><strong>机械能守恒条件</strong>：只有动能和势能相互转化（<span class="cloze">不计摩擦和空气阻力</span>），如：人造卫星近地点（速度最大、动能最大）↔ 远地点（重力势能最大）。</li>
+                <li><strong>机械能减小</strong>：考虑阻力（弹跳小球越跳越低）、匀速下降的降落伞（动能不变、重力势能减小 → 机械能减小）。</li>
+                <li><strong>机械能增大</strong>：加速上升的火箭（动能增、势能增）；洒水车水平匀速洒水时，质量减小 → 动能<span class="cloze">减小</span>！</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout callout-exp">
+            <div class="callout-title">🧪 必考实验：探究影响动能大小的因素</div>
+            <ul>
+              <li><strong>研究方法</strong>：<span class="cloze">控制变量法</span> + <span class="cloze">转换法</span>（通过观察<strong>木块被推动的距离</strong>来反映小球动能大小）。</li>
+              <li><strong>探动能与速度关系</strong>：让<strong>同一小球</strong>从斜面<strong>不同高度</strong>由静止滚下（使到达水平面时初速度不同）。</li>
+              <li><strong>探动能与质量关系</strong>：让<strong>不同质量的小球</strong>从斜面<strong>同一高度</strong>由静止滚下（保证到达水平面时<span class="cloze">初速度相同</span>）。</li>
+              <li><strong>木块若滑出木板</strong>：改进方法是降低小球滚下高度或增大木块质量。若水平面绝对光滑，则<span class="cloze">不能完成实验</span>（木块将做匀速直线运动，无法比较距离）。</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Topic 7: Internal Energy & Heat Transfer -->
+        <article class="topic-card" id="t-internal" data-priority="p3" data-tags="内能 热传递 温度 热量 辨析">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p3">🔴 核心必考 ★★★</span>
+                <span class="topic-title">7. 内能与热传递（温度/热量/内能辨析）</span>
+                <span class="folder-tag">14【基础】/ 15【提高】内能 热传递</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-internal" /> 已掌握</label>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>📌 内能与热传递核心要点</h4>
+              <ul>
+                <li><strong>内能</strong>：物体内部所有分子的<strong>分子动能</strong>和<strong>分子势能</strong>的总和。</li>
+                <li><strong>重要特性</strong>：<span class="cloze">一切物体在任何温度下都具有内能</span>（0℃的冰也有内能！）。</li>
+                <li><strong>影响内能的因素</strong>：温度、质量、状态、种类。</li>
+                <li><strong>热传递条件</strong>：存在<span class="cloze">温度差</span>；方向：从<strong>高温物体</strong>传向<strong>低温物体</strong>（不是从内能大的传向内能小的！），传递的是<strong>热量（能量）</strong>，不是温度！</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>🔍 温度、内能、热量“三胞胎”必考辨析</h4>
+              <ul>
+                <li><strong>动词搭配</strong>：温度用“高低/升高/降低”；内能用“大小/增加/减少/具有”；热量是过程量，只能用“<span class="cloze">吸收/放出</span>”，<strong>绝对不能说“物体含有/具有多少热量”</strong>！</li>
+                <li><strong>温度升高</strong> → 同一物体内能<strong>一定增加</strong>；</li>
+                <li><strong>内能增加</strong> → 温度<strong>不一定升高</strong>（如：<span class="cloze">晶体熔化、液体沸腾</span>时吸热，内能增加但温度不变！）；</li>
+                <li><strong>物体吸热</strong> → 温度不一定升高（同上）；</li>
+                <li><strong>温度升高</strong> → 不一定吸热（也可能是<span class="cloze">外界对物体做功</span>！）。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Topic 8: Specific Heat Capacity -->
+        <article class="topic-card" id="t-heat" data-priority="p3" data-tags="exp adv 比热容 Q=cmt 水 热平衡">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p3">🔴 核心必考 ★★★</span>
+                <span class="topic-title">8. 比热容与热量计算</span>
+                <span class="folder-tag">16【基础】/ 17【提高】比热容</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-heat" /> 已掌握</label>
+          </div>
+
+          <div class="formula-bar">
+            <div class="formula-pill">
+              <span class="formula-math">Q<sub>吸</sub> = c · m · (t - t<sub>0</sub>)</span>
+              <span class="formula-note">Q<sub>放</sub> = c · m · (t<sub>0</sub> - t)</span>
+            </div>
+            <div class="formula-pill">
+              <span class="formula-math">c<sub>水</sub> = 4.2 × 10<sup>3</sup> J/(kg·℃)</span>
+              <span class="formula-note">物理意义：1 kg 水温度升高 1℃ 吸收 4.2×10³ J 热量</span>
+            </div>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>💧 比热容的特性与应用</h4>
+              <ul>
+                <li><strong>特性</strong>：比热容是物质本身的属性，只与<strong>物质种类和状态</strong>有关（水与冰比热容不同！），与质量 m、吸放热 Q、温度变化 Δt <strong>无关</strong>。</li>
+                <li><strong>水的比热容大</strong>的应用：汽车发动机冷却液、暖气供暖、海陆风形成、沿海地区昼夜温差比内陆（如延安黄土高原）小。</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>🧮 审题关键字防坑指南</h4>
+              <ul>
+                <li>“升高<strong>了</strong> 20℃” → Δt = 20℃；“升高<strong>到</strong> 20℃” → 末温 t = 20℃。</li>
+                <li><strong>沸腾上限陷阱</strong>：1 标准大气压下，20℃ 的水计算得升高了 95℃？错！最多只能升高到 <span class="cloze">100℃</span>，故实际 Δt = 80℃！</li>
+                <li><strong>热平衡方程</strong>（不计热损失）：Q<sub>吸</sub> = Q<sub>放</sub> → c<sub>1</sub>m<sub>1</sub>(t - t<sub>1</sub>) = c<sub>2</sub>m<sub>2</sub>(t<sub>2</sub> - t)。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout callout-exp">
+            <div class="callout-title">🧪 必考实验：比较不同物质的吸热能力（水 vs 食用油/沙子）</div>
+            <ul>
+              <li><strong>控制变量</strong>：取<span class="cloze">质量相等</span>（不能说体积相等！）的水和煤油，用<strong>相同的加热器</strong>（保证相同时间内吸收热量相同）。</li>
+              <li><strong>转换法</strong>：用<span class="cloze">加热时间的长短</span>来反映吸收热量的多少。</li>
+              <li><strong>两种比较方式</strong>：① 加热相同时间（吸热相同），比温度升高多少（升温慢的比热容大）；② 升高相同温度，比加热时间长短（耗时长的比热容大）。</li>
+              <li><strong>图像识别</strong>：T-t 图像中，质量相同时，斜率越缓（升温越慢）的物质比热容越<span class="cloze">大</span>！</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Topic 9: Energy Conversion & Heat Engine -->
+        <article class="topic-card" id="t-engine" data-priority="p3" data-tags="adv 做功改变内能 热值 热机 四冲程 效率">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p3">🔴 核心必考 ★★★</span>
+                <span class="topic-title">9. 机械能与内能的相互转化 · 热值与热机</span>
+                <span class="folder-tag">18【基础】/ 19【提高】相互转化 ｜ 20-21 全章复习</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-engine" /> 已掌握</label>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>🔥 改变内能的两种等效方式</h4>
+              <ul>
+                <li><strong>热传递</strong>：能量的<span class="cloze">转移</span>（本质仍是内能）。例：晒太阳、哈气取暖、烧水。</li>
+                <li><strong>做功</strong>：能量的<span class="cloze">转化</span>（机械能 ↔ 内能）。</li>
+                <li>① 对物体做功（压缩空气引火仪、搓手、钻木取火）→ 机械能→内能，温度升高；</li>
+                <li>② 物体对外做功（水蒸气冲开瓶塞并出现“白气”）→ 内能→机械能，内能减小温度降低（水蒸气液化）。</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>⛽ 燃料的热值（q）</h4>
+              <ul>
+                <li><strong>定义</strong>：1 kg（或 1 m<sup>3</sup>）某种燃料<span class="cloze">完全燃烧</span>放出的热量。</li>
+                <li><strong>特性</strong>：只与燃料种类有关，与质量、是否完全燃烧<strong>无关</strong>！</li>
+                <li><strong>固/液燃料</strong>：Q<sub>放</sub> = m · q（单位 J/kg）；<strong>气体燃料</strong>：Q<sub>放</sub> = V · q（单位 J/m<sup>3</sup>）。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="diagram-box">
+            <svg viewBox="0 0 640 155" width="600" aria-label="四冲程汽油机工作循环对比">
+              <rect x="0" y="0" width="640" height="155" fill="#f8fafc" rx="8"/>
+              <!-- 1. Intake -->
+              <g transform="translate(15,12)">
+                <rect width="142" height="130" rx="8" fill="#fff" stroke="#cbd5e1"/>
+                <text x="71" y="20" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">① 吸气冲程</text>
+                <text x="71" y="42" font-size="11.5" fill="#334155" text-anchor="middle">进气门开 · 排气门关</text>
+                <text x="71" y="64" font-size="13" font-weight="700" fill="#0284c7" text-anchor="middle">活塞 ↓ 向下</text>
+                <text x="71" y="88" font-size="11.5" fill="#64748b" text-anchor="middle">靠飞轮惯性完成</text>
+                <text x="71" y="112" font-size="11.5" fill="#64748b" text-anchor="middle">无能量转化</text>
+              </g>
+              <!-- 2. Compression -->
+              <g transform="translate(171,12)">
+                <rect width="142" height="130" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+                <text x="71" y="20" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="middle">② 压缩冲程 ★</text>
+                <text x="71" y="42" font-size="11.5" fill="#334155" text-anchor="middle">两气门全关闭</text>
+                <text x="71" y="64" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="middle">活塞 ↑ 向上</text>
+                <text x="71" y="88" font-size="11.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">机械能 → 内能</text>
+                <text x="71" y="112" font-size="11.5" fill="#475569" text-anchor="middle">靠飞轮惯性完成</text>
+              </g>
+              <!-- 3. Power -->
+              <g transform="translate(327,12)">
+                <rect width="142" height="130" rx="8" fill="#fef2f2" stroke="#fca5a5"/>
+                <text x="71" y="20" font-size="13" font-weight="700" fill="#b91c1c" text-anchor="middle">③ 做功冲程 ★★★</text>
+                <text x="71" y="42" font-size="11.5" fill="#334155" text-anchor="middle">两气门全关 · 点火</text>
+                <text x="71" y="64" font-size="13" font-weight="700" fill="#dc2626" text-anchor="middle">活塞 ↓ 向下</text>
+                <text x="71" y="88" font-size="11.5" font-weight="700" fill="#dc2626" text-anchor="middle">内能 → 机械能</text>
+                <text x="71" y="112" font-size="11.5" font-weight="700" fill="#b91c1c" text-anchor="middle">唯一对外做功!</text>
+              </g>
+              <!-- 4. Exhaust -->
+              <g transform="translate(483,12)">
+                <rect width="142" height="130" rx="8" fill="#fff" stroke="#cbd5e1"/>
+                <text x="71" y="20" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">④ 排气冲程</text>
+                <text x="71" y="42" font-size="11.5" fill="#334155" text-anchor="middle">进气门关 · 排气门开</text>
+                <text x="71" y="64" font-size="13" font-weight="700" fill="#0284c7" text-anchor="middle">活塞 ↑ 向上</text>
+                <text x="71" y="88" font-size="11.5" fill="#64748b" text-anchor="middle">靠飞轮惯性完成</text>
+                <text x="71" y="112" font-size="11.5" fill="#64748b" text-anchor="middle">排出废气</text>
+              </g>
+            </svg>
+            <div class="diagram-caption">图2-1 四冲程内燃机黄金比例：1 个工作循环 = 4 个冲程 = 飞轮转 2 圈 = 对外做功 1 次！</div>
+          </div>
+
+          <div class="formula-bar">
+            <div class="formula-pill">
+              <span class="formula-math">η<sub>热机</sub> = <span class="frac"><span class="num">W<sub>有</sub></span><span class="den">Q<sub>放</sub></span></span> = <span class="frac"><span class="num">Fs 或 Pt</span><span class="den">mq</span></span></span>
+              <span class="formula-note">汽车力热综合压轴大题核心公式！</span>
+            </div>
+            <div class="formula-pill">
+              <span class="formula-math">η<sub>炉灶</sub> = <span class="frac"><span class="num">Q<sub>吸</sub></span><span class="den">Q<sub>放</sub></span></span> = <span class="frac"><span class="num">cmΔt</span><span class="den">mq 或 Vq</span></span></span>
+              <span class="formula-note">烧水加热效率计算必用</span>
+            </div>
+          </div>
+
+          <div class="callout callout-adv">
+            <div class="callout-title">🚀 【提高】飞轮转速速算技巧 &amp; 力热综合</div>
+            <ul>
+              <li><strong>转速题秒杀</strong>：例：某汽油机飞轮转速为 <code>2400 r/min</code> → 先化成每秒：<span class="cloze">2400 ÷ 60 = 40 r/s</span> → 每秒完成 <span class="cloze">20</span> 个工作循环，对外做功 <span class="cloze">20</span> 次，完成 <span class="cloze">80</span> 个冲程！</li>
+              <li><strong>汽油机 vs 柴油机</strong>：汽油机顶部是<strong>火花塞（点燃式）</strong>，吸入油气混合物；柴油机顶部是<strong>喷油嘴（压燃式）</strong>，只吸空气，热机效率更高。</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- ==================== CHAPTER 13 ==================== -->
+      <section class="chapter-section" id="ch13">
+        <div class="chapter-header">
+          <h3>第三模块 · 第十三章 电路初探</h3>
+          <span class="chapter-meta">对应目录：22–30 节 ｜ 预计期末分值：8–12 分（电学地基）</span>
+        </div>
+
+        <!-- Topic 10: Intro to Circuits -->
+        <article class="topic-card" id="t-circuit" data-priority="p1" data-tags="电路 电源 用电器 通路 断路 短路">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p1">🔵 基础了解 ★☆☆</span>
+                <span class="topic-title">10. 初识家用电器和电路</span>
+                <span class="folder-tag">22 初识家用电器和电路</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-circuit" /> 已掌握</label>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>📌 电路四要素与能量转化</h4>
+              <ul>
+                <li><strong>电源</strong>：提供电能（干电池：化学能→电能；充电宝<span class="cloze">充电时是用电器</span>，放电时是电源！）。</li>
+                <li><strong>用电器</strong>：消耗电能，转化为其他形式能量。</li>
+                <li><strong>开关</strong>：控制电路通断（连接电路时开关必须<span class="cloze">断开</span>）。</li>
+                <li><strong>导线</strong>：输送电能。</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>⚡ 电路的三种状态（局部短路高频！）</h4>
+              <ul>
+                <li><strong>通路</strong>：处处连通，有电流，用电器正常工作。</li>
+                <li><strong>断路（开路）</strong>：某处断开，无电流。</li>
+                <li><strong>电源短路</strong>：导线直接连电源正负极，电流极大，<strong>烧毁电源</strong>（严禁！）。</li>
+                <li><strong>用电器局部短路</strong>：导线直接并接在某用电器两端 → <span class="cloze">该用电器不工作，其他串联用电器变亮且不会烧电源</span>！</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Topic 11: Series & Parallel -->
+        <article class="topic-card" id="t-series" data-priority="p2" data-tags="adv 串联 并联 电路设计">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p2">🟠 重点掌握 ★★☆</span>
+                <span class="topic-title">11. 电路连接的基本方式（串联与并联）</span>
+                <span class="folder-tag">23【基础】/ 24【提高】电路连接的基本方式</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-series" /> 已掌握</label>
+          </div>
+
+          <table class="data-table">
+            <thead>
+              <tr><th>对比维度</th><th>串联电路</th><th>并联电路</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>电流路径</strong></td><td>只有<strong>一条</strong>路径</td><td>有<strong>两条或以上</strong>路径（干路 + 支路）</td></tr>
+              <tr><td><strong>用电器相互影响</strong></td><td><span class="cloze">相互影响</span>（一处断路，全部熄灭）</td><td><span class="cloze">互不影响</span>（一条支路断路，其他支路照常工作）</td></tr>
+              <tr><td><strong>开关控制作用</strong></td><td>控制所有用电器，与位置无关</td><td>干路开关控全部；支路开关只控本支路</td></tr>
+              <tr><td><strong>生活实例</strong></td><td>节日小彩灯（部分）、开关与所控灯泡</td><td><strong>教室日光灯、路灯、红绿灯、家庭各用电器</strong></td></tr>
+            </tbody>
+          </table>
+
+          <div class="callout callout-adv">
+            <div class="callout-title">🚀 【提高】延安期末高频题型：生活情境电路设计</div>
+            <ul>
+              <li><strong>“同时满足才工作” → 串联开关</strong>：例：楼道声光控灯（声控 + 光控串联）、电动车刷卡且按启动键才启动。</li>
+              <li><strong>“任意满足就工作” → 并联开关</strong>：例：公交车前后门任一按钮按下都响铃（两开关并联在干路电铃上）、门禁人脸或刷卡都能开门。</li>
+              <li><strong>“互不影响 / 独立工作” → 用电器并联</strong>：例：吹风机“只吹冷风（单开电机）/ 吹热风（电机+电热丝同时工作），但绝不能只发热不吹风” → 电机与电热丝并联，总开关控电机，支路开关单独控电热丝！</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Topic 12: Current & Rules -->
+        <article class="topic-card" id="t-current" data-priority="p2" data-tags="exp 电流 电流表 串并联电流规律">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p2">🟠 重点掌握 ★★☆</span>
+                <span class="topic-title">12. 电流的测量与串、并联电流规律</span>
+                <span class="folder-tag">25-26 电流测量 ｜ 27-28 电流规律 ｜ 29-30 全章复习</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-current" /> 已掌握</label>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>📌 电流与电流表使用规则</h4>
+              <ul>
+                <li><strong>电流方向</strong>：规定<span class="cloze">正电荷定向移动</span>的方向（金属导体中自由电子定向移动方向与电流方向<strong>相反</strong>！）。电源外部从正极流向负极。</li>
+                <li><strong>单位换算</strong>：1 A = 10<sup>3</sup> mA = 10<sup>6</sup> μA。</li>
+                <li><strong>使用三原则</strong>：① 必须<strong>串联</strong>；② 电流<strong>“正进负出”</strong>（接反指针反偏）；③ 严禁直接接在电源两极（电流表内阻极小，相当于<span class="cloze">导线</span>，会烧毁电源和表！）。</li>
+                <li><strong>双量程读数</strong>：0~0.6 A 分度值 <span class="cloze">0.02 A</span>；0~3 A 分度值 <span class="cloze">0.1 A</span>（大量程读数是小量程的 <strong>5 倍</strong>！）。</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>📏 串、并联电流规律</h4>
+              <ul>
+                <li><strong>串联电路</strong>：电流处处相等 → <strong>I = I<sub>1</sub> = I<sub>2</sub></strong>。</li>
+                <li><strong>并联电路</strong>：干路电流等于各支路电流之和 → <strong>I = I<sub>1</sub> + I<sub>2</sub></strong>。</li>
+                <li><strong>常见估算</strong>：家用电冰箱约 1 A，空调约 5 A，LED 节能灯约 0.05 A，计算器约 100 μA。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout callout-trap">
+            <div class="callout-title">⚠️ 易错警报（实验与概念）</div>
+            <ul>
+              <li><strong>“两灯电流相等，则一定串联？”</strong> → <strong>错！</strong>两盏<span class="cloze">规格完全相同</span>的灯泡并联时，电流也相等！</li>
+              <li><strong>探究串并联电流规律实验中</strong>：必须选用<span class="cloze">不同规格</span>的灯泡多次实验，防止得出“并联支路电流一定相等”的错误结论！</li>
+              <li><strong>并联双电流表指针偏转角度相同</strong>：干路电流表一定选了 0~3 A 量程，支路选了 0~0.6 A 量程，则 I<sub>干</sub> = 5 I<sub>支1</sub>，另一支路电流 I<sub>支2</sub> = 4 I<sub>支1</sub>！</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- ==================== VOLTAGE & RESISTANCE ==================== -->
+      <section class="chapter-section" id="ch-vr">
+        <div class="chapter-header">
+          <h3>第四模块 · 电压与电阻</h3>
+          <span class="chapter-meta">对应目录：31–38 节 ｜ 预计期末分值：10–14 分（故障分析核心）</span>
+        </div>
+
+        <!-- Topic 13: Voltage & Fault Analysis -->
+        <article class="topic-card" id="t-voltage" data-priority="p3" data-tags="exp adv 电压 电压表 串并联电压规律 电路故障">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p3">🔴 核心必考 ★★★</span>
+                <span class="topic-title">13. 电压、串并联电压规律与电路故障分析</span>
+                <span class="folder-tag">31-32 电压 ｜ 33-34 串并联电压规律</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-voltage" /> 已掌握</label>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>📌 电压与电压表核心要点</h4>
+              <ul>
+                <li><strong>电压作用</strong>：电压是使电荷定向移动形成电流的原因（电源提供电压）。<strong>有电压不一定有电流</strong>（需通路），有电流一定有电压。</li>
+                <li><strong>必背常见电压值</strong>：一节干电池 <span class="cloze">1.5 V</span>；铅蓄电池 <span class="cloze">2 V</span>；我国家庭照明电路 <span class="cloze">220 V</span>；对人体安全电压 <span class="cloze">不高于 36 V</span>。</li>
+                <li><strong>电压表特点</strong>：<strong>并联</strong>接入，“正进负出”，内阻极大相当于<span class="cloze">断路</span>，<strong>可以直接接在电源两极</strong>测电源电压。</li>
+                <li><strong>量程与分度值</strong>：0~3 V（0.1 V）；0~15 V（0.5 V），也是 <strong>5 倍关系</strong>。</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>📏 电压规律 &amp; 测量对象判别法</h4>
+              <ul>
+                <li><strong>串联电路</strong>：总电压等于各部分电压之和 → <strong>U = U<sub>1</sub> + U<sub>2</sub></strong>。</li>
+                <li><strong>并联电路</strong>：各支路两端电压相等 → <strong>U = U<sub>1</sub> = U<sub>2</sub></strong>。</li>
+                <li><strong>判断电压表测谁（抱谁测谁 / 去源法）</strong>：去掉电源，看电压表和哪个用电器构成闭合回路，就测谁两端电压！（注意：不能同时抱住电源和用电器，若抱住电源和 L<sub>1</sub>，其实测的是 L<sub>2</sub>！）。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout callout-adv">
+            <div class="callout-title">🚀 【提高必考】串联电路故障分析速查表（期末高频选择！）</div>
+            <p style="margin-bottom: 8px; font-size: 13px;">设 L<sub>1</sub>、L<sub>2</sub> 串联，电流表 A 测电路电流，电压表 V 测 <strong>L<sub>1</sub></strong> 两端电压：</p>
+            <table class="data-table" style="margin: 0;">
+              <thead>
+                <tr><th>现象（L₁、L₂ 亮灭）</th><th>电流表 A</th><th>电压表 V（测 L₁）</th><th>故障结论（记口诀！）</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>两灯<strong>都不亮</strong></td><td><strong>无示数</strong></td><td><strong>有示数（≈电源电压）</strong></td><td><span class="cloze">L₁ 断路</span>（表内断路：电压表串联进电路！）</td></tr>
+                <tr><td>两灯<strong>都不亮</strong></td><td><strong>无示数</strong></td><td><strong>无示数</strong></td><td><span class="cloze">L₂ 断路</span>（表外断路：整条回路断开）</td></tr>
+                <tr><td>L₁ 不亮，L₂ <strong>更亮</strong></td><td><strong>有示数（变大）</strong></td><td><strong>无示数（0 V）</strong></td><td><span class="cloze">L₁ 短路</span>（表内短路：被导线短接电压为 0）</td></tr>
+                <tr><td>L₁ <strong>更亮</strong>，L₂ 不亮</td><td><strong>有示数（变大）</strong></td><td><strong>有示数（=电源电压）</strong></td><td><span class="cloze">L₂ 短路</span>（表外短路：全部电压加在 L₁ 上）</td></tr>
+              </tbody>
+            </table>
+            <p style="margin-top: 8px; font-size: 13px; font-weight: 700;">💡 秒杀口诀：电流表无示数必是“断路”，有示数必是“短路”；电压表有示数指向“内断或外短”，无示数指向“外断或内短”！</p>
+          </div>
+        </article>
+
+        <!-- Topic 14: Resistance & Rheostat -->
+        <article class="topic-card" id="t-resistor" data-priority="p2" data-tags="exp 电阻 滑动变阻器 影响因素 电阻箱">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p2">🟠 重点掌握 ★★☆</span>
+                <span class="topic-title">14. 电阻与变阻器</span>
+                <span class="folder-tag">35-36 电阻 变阻器 ｜ 37-38《电压和电阻》全章复习</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-resistor" /> 已掌握</label>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>📌 电阻概念与决定因素</h4>
+              <ul>
+                <li><strong>本质</strong>：电阻是导体<strong>本身的一种性质</strong>，只决定于导体的<span class="cloze">材料、长度、横截面积、温度</span>，与导体两端电压 U、通过电流 I <strong>完全无关</strong>！（哪怕不通电，电阻也不为 0！）。</li>
+                <li><strong>规律</strong>：同材料时，越长电阻越大，越细（S 越小）电阻越大；大多数金属温度升高电阻<span class="cloze">增大</span>（灯丝就是典型！）。</li>
+                <li><strong>特殊材料</strong>：<strong>半导体</strong>（二极管单向导电性、LED、热敏/光敏电阻）；<strong>超导体</strong>（低温电阻为 0，适合远距离输电、磁悬浮，<strong>不能</strong>用来做电热丝！）。</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>🎚️ 滑动变阻器与电阻箱</h4>
+              <ul>
+                <li><strong>原理</strong>：通过改变接入电路中电阻丝的<span class="cloze">长度</span>来改变电阻。</li>
+                <li><strong>接法</strong>：<strong>串联</strong>接入电路，接线柱遵循<strong>“一上一下”</strong>（阻值变化看<span class="cloze">下接线柱</span>：滑片离下接线柱越远，电阻越大！）。</li>
+                <li><strong>错误接法后果</strong>：“同上”→ 阻值恒为 0（导线）；“同下”→ 阻值恒为最大（定值电阻），滑片都失去调节作用！</li>
+                <li><strong>闭合开关前</strong>：滑片必须移到<span class="cloze">阻值最大处</span>（保护电路）。</li>
+                <li><strong>铭牌含义</strong>（如“20Ω 2A”）：最大阻值 20 Ω，允许通过的最大电流 2 A。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="diagram-box">
+            <svg viewBox="0 0 600 135" width="540" aria-label="滑动变阻器一上一下接法示意图">
+              <rect x="0" y="0" width="600" height="135" fill="#f8fafc" rx="8"/>
+              <!-- Rod -->
+              <line x1="120" y1="35" x2="480" y2="35" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="120" cy="35" r="6" fill="#fff" stroke="#1d4ed8" stroke-width="2.5"/>
+              <circle cx="480" cy="35" r="6" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+              <text x="120" y="22" font-size="12" font-weight="700" fill="#1d4ed8" text-anchor="middle">C (上)</text>
+              <text x="480" y="22" font-size="12" fill="#64748b" text-anchor="middle">D (上)</text>
+              <!-- Coil -->
+              <rect x="135" y="68" width="330" height="24" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+              <!-- Effective part A to P -->
+              <rect x="135" y="68" width="135" height="24" rx="4" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
+              <text x="202" y="84" font-size="11.5" font-weight="700" fill="#991b1b" text-anchor="middle">有效电阻段 AP</text>
+              <!-- Slider P -->
+              <rect x="262" y="25" width="16" height="43" rx="3" fill="#1d4ed8"/>
+              <polygon points="270,68 263,58 277,58" fill="#1d4ed8"/>
+              <text x="290" y="53" font-size="12" font-weight="700" fill="#1d4ed8">滑片 P → 右移，AP 变长 → R 变大</text>
+              <!-- Bottom terminals -->
+              <circle cx="120" cy="80" r="6" fill="#fff" stroke="#dc2626" stroke-width="2.5"/>
+              <circle cx="480" cy="80" r="6" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+              <text x="120" y="103" font-size="12" font-weight="700" fill="#dc2626" text-anchor="middle">A (下·已接)</text>
+              <text x="480" y="103" font-size="12" fill="#64748b" text-anchor="middle">B (下)</text>
+              <!-- Current path -->
+              <path d="M 65 80 L 114 80 M 120 35 L 65 35" stroke="#dc2626" stroke-width="2.5"/>
+              <text x="300" y="124" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">记忆口诀：“一上一下，近下变小，远下变大”</text>
+            </svg>
+            <div class="diagram-caption">图4-1 滑动变阻器有效电阻判定图（C、A 接入时，有效部分为 AP 段）</div>
+          </div>
+
+          <div class="callout callout-exp">
+            <div class="callout-title">🧪 常考实验：探究影响电阻大小的因素</div>
+            <ul>
+              <li><strong>转换法</strong>：通过观察<span class="cloze">电流表示数</span>（比看灯泡亮度更准确！）来比较电阻丝电阻大小。</li>
+              <li><strong>加串联小灯泡的作用</strong>：既可粗略显示电流大小，又能<strong>保护电路</strong>（防止电阻丝阻值过小时短路）。</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- ==================== CHAPTER 14: OHM'S LAW ==================== -->
+      <section class="chapter-section" id="ch14">
+        <div class="chapter-header">
+          <h3>第五模块 · 第十四章 欧姆定律（全卷电学核心！）</h3>
+          <span class="chapter-meta">对应目录：39–44 节 ｜ 预计期末分值：18–24 分</span>
+        </div>
+
+        <!-- Topic 15: Ohm's Law -->
+        <article class="topic-card" id="t-ohm" data-priority="p3" data-tags="exp 欧姆定律 探究电流与电压电阻关系 控制变量">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p3">🔴 核心必考 ★★★</span>
+                <span class="topic-title">15. 欧姆定律及实验探究</span>
+                <span class="folder-tag">39 欧姆定律</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-ohm" /> 已掌握</label>
+          </div>
+
+          <div class="formula-bar">
+            <div class="formula-pill">
+              <span class="formula-math">I = <span class="frac"><span class="num">U</span><span class="den">R</span></span></span>
+              <span class="formula-note">变形式：U = IR，R = U/I（注意 R 不随 U、I 变！）</span>
+            </div>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>📌 欧姆定律文字表述与“三性”</h4>
+              <ul>
+                <li><strong>内容</strong>：导体中的电流，跟导体两端的电压成<span class="cloze">正比</span>，跟导体的电阻成<span class="cloze">反比</span>。</li>
+                <li><strong>同体性</strong>：I、U、R 必须对应<strong>同一段导体</strong>。</li>
+                <li><strong>同时性</strong>：必须是<strong>同一时刻</strong>的电学量。</li>
+                <li><strong>统一性</strong>：单位必须统一为 A、V、Ω。</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>⚠️ 因果关系描述陷阱（填空必扣分点！）</h4>
+              <ul>
+                <li>✅ 正确：“电阻一定时，<strong>电流与电压成正比</strong>”；“电压一定时，<strong>电流与电阻成反比</strong>”。</li>
+                <li>❌ 错误：不能说“电压与电流成正比”（电压是因，电流是果）；更不能说“电阻与电压成正比、与电流成反比”！</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout callout-exp">
+            <div class="callout-title">🧪 必考实验：探究电流与电压、电阻的关系（滑动变阻器两次不同作用！）</div>
+            <ul>
+              <li><strong>保护电路</strong>：两个实验中滑动变阻器都有保护电路的作用。</li>
+              <li><strong>① 探究 I 与 U 的关系（控制 R 一定）</strong>：滑动变阻器的主要作用是<span class="cloze">改变定值电阻两端的电压</span>（多测几组数据，找普遍规律）。<em>注意：不能用小灯泡代替定值电阻，因为灯丝电阻随温度升高而增大！</em></li>
+              <li><strong>② 探究 I 与 R 的关系（控制 U 一定）</strong>：滑动变阻器的主要作用是<span class="cloze">控制定值电阻两端的电压不变</span>。</li>
+              <li><strong>“换大调大”口诀</strong>：将 5Ω 电阻换成 10Ω 电阻后，直接闭合开关，电压表示数会<strong>变大</strong>，此时应将滑片向<strong>阻值变大</strong>的方向移动，眼睛盯着<strong>电压表</strong>直到示数恢复原值！</li>
+              <li><strong>变阻器最大阻值选型公式</strong>：要使最大定值电阻 R<sub>max</sub> 仍能分得控制电压 U<sub>0</sub>，变阻器最大阻值需满足：<span class="cloze">R<sub>滑max</sub> ≥ (U<sub>源</sub> - U<sub>0</sub>) / U<sub>0</sub> · R<sub>max</sub></span>！</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Topic 16: Measuring Resistance -->
+        <article class="topic-card" id="t-measure-r" data-priority="p3" data-tags="exp adv 伏安法测电阻 特殊测电阻 伏阻法 安阻法">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p3">🔴 核心必考 ★★★</span>
+                <span class="topic-title">16. 伏安法测电阻与特殊法测电阻</span>
+                <span class="folder-tag">40 电阻的测量</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-measure-r" /> 已掌握</label>
+          </div>
+
+          <div class="diagram-box">
+            <svg viewBox="0 0 600 165" width="540" aria-label="伏安法测电阻标准电路图">
+              <rect x="0" y="0" width="600" height="165" fill="#f8fafc" rx="8"/>
+              <!-- Main loop -->
+              <line x1="90" y1="45" x2="175" y2="45" stroke="#0f172a" stroke-width="2"/>
+              <line x1="255" y1="45" x2="350" y2="45" stroke="#0f172a" stroke-width="2"/>
+              <line x1="430" y1="45" x2="510" y2="45" stroke="#0f172a" stroke-width="2"/>
+              <line x1="510" y1="45" x2="510" y2="135" stroke="#0f172a" stroke-width="2"/>
+              <line x1="510" y1="135" x2="335" y2="135" stroke="#0f172a" stroke-width="2"/>
+              <line x1="285" y1="135" x2="215" y2="135" stroke="#0f172a" stroke-width="2"/>
+              <line x1="185" y1="135" x2="90" y2="135" stroke="#0f172a" stroke-width="2"/>
+              <line x1="90" y1="135" x2="90" y2="45" stroke="#0f172a" stroke-width="2"/>
+              <!-- Rx -->
+              <rect x="175" y="33" width="80" height="24" fill="#fff" stroke="#1d4ed8" stroke-width="2.2"/>
+              <text x="215" y="50" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="middle">Rₓ / L</text>
+              <!-- Voltmeter parallel to Rx -->
+              <line x1="155" y1="45" x2="155" y2="95" stroke="#dc2626" stroke-width="1.8"/>
+              <line x1="275" y1="45" x2="275" y2="95" stroke="#dc2626" stroke-width="1.8"/>
+              <line x1="155" y1="95" x2="201" y2="95" stroke="#dc2626" stroke-width="1.8"/>
+              <line x1="229" y1="95" x2="275" y2="95" stroke="#dc2626" stroke-width="1.8"/>
+              <circle cx="215" cy="95" r="14" fill="#fff" stroke="#dc2626" stroke-width="2"/>
+              <text x="215" y="100" font-size="13" font-weight="700" fill="#dc2626" text-anchor="middle">V</text>
+              <!-- Rheostat -->
+              <rect x="350" y="35" width="80" height="20" fill="#fff" stroke="#334155" stroke-width="2"/>
+              <line x1="390" y1="18" x2="390" y2="34" stroke="#334155" stroke-width="2"/>
+              <polygon points="390,35 385,27 395,27" fill="#334155"/>
+              <line x1="390" y1="18" x2="465" y2="18" stroke="#334155" stroke-width="1.8"/>
+              <line x1="465" y1="18" x2="465" y2="45" stroke="#334155" stroke-width="1.8"/>
+              <text x="390" y="72" font-size="12" fill="#334155" text-anchor="middle">滑动变阻器 R滑</text>
+              <!-- Ammeter -->
+              <circle cx="510" cy="92" r="14" fill="#fff" stroke="#16a34a" stroke-width="2"/>
+              <text x="510" y="97" font-size="13" font-weight="700" fill="#16a34a" text-anchor="middle">A</text>
+              <!-- Switch -->
+              <circle cx="335" cy="135" r="3" fill="#0f172a"/>
+              <circle cx="285" cy="135" r="3" fill="#0f172a"/>
+              <line x1="285" y1="135" x2="330" y2="118" stroke="#0f172a" stroke-width="2.2"/>
+              <text x="310" y="154" font-size="12" fill="#334155" text-anchor="middle">S</text>
+              <!-- Battery -->
+              <line x1="215" y1="120" x2="215" y2="150" stroke="#0f172a" stroke-width="2"/>
+              <line x1="205" y1="127" x2="205" y2="143" stroke="#0f172a" stroke-width="4"/>
+              <line x1="195" y1="120" x2="195" y2="150" stroke="#0f172a" stroke-width="2"/>
+              <line x1="185" y1="127" x2="185" y2="143" stroke="#0f172a" stroke-width="4"/>
+              <text x="200" y="114" font-size="11.5" fill="#475569" text-anchor="middle">电源</text>
+            </svg>
+            <div class="diagram-caption">图5-1 伏安法“万能电路”：同一电路可做【探究I-U-R】、【测电阻】、【测小灯泡电功率】三大必考实验！</div>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>📊 测“定值电阻” vs 测“小灯泡电阻”</h4>
+              <ul>
+                <li><strong>实验原理</strong>：<span class="cloze">R = U / I</span>。</li>
+                <li><strong>测定值电阻</strong>：多次测量是为了<span class="cloze">求平均值，减小误差</span>；U-I 图像是过原点的<strong>直线</strong>。</li>
+                <li><strong>测小灯泡电阻</strong>：多次测量是为了<strong>探究灯丝电阻随温度的变化规律</strong>，<span class="cloze">绝对不能求平均值</span>（不同电压下灯丝温度不同，电阻不同！）；U-I 图像是<strong>曲线</strong>！</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>🚀 【提高压轴】缺表特殊测电阻（安阻法/伏阻法）</h4>
+              <ul>
+                <li><strong>伏阻法（只有电压表 + 已知 R<sub>0</sub>）</strong>：利用<span class="cloze">串联电流相等</span> → 测 U<sub>x</sub> 和 U<sub>0</sub>（或总电压 U）→ <strong>R<sub>x</sub> = (U<sub>x</sub> / U<sub>0</sub>) · R<sub>0</sub></strong>。</li>
+                <li><strong>安阻法（只有电流表 + 已知 R<sub>0</sub>）</strong>：利用<span class="cloze">并联电压相等</span>（或电源电压不变）→ 测 I<sub>x</sub> 和 I<sub>0</sub> → <strong>R<sub>x</sub> = (I<sub>0</sub> / I<sub>x</sub>) · R<sub>0</sub></strong>。</li>
+                <li><strong>等效替代法</strong>：用电阻箱代替 R<sub>x</sub>，调电阻箱使电流表（或电压表）示数与原示数相同，则 R<sub>x</sub> = R<sub>箱</sub>。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Topic 17: Ohm's Law Applications & Dynamic Circuits -->
+        <article class="topic-card" id="t-ohm-app" data-priority="p3" data-tags="adv 欧姆定律应用 串并联 分压 分流 动态电路 极值 范围">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p3">🔴 核心必考 ★★★</span>
+                <span class="topic-title">17. 欧姆定律在串并联中的应用 · 动态电路与极值压轴</span>
+                <span class="folder-tag">41-42 串并联应用 ｜ 43-44《欧姆定律》全章复习</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-ohm-app" /> 已掌握</label>
+          </div>
+
+          <div class="formula-bar">
+            <div class="formula-pill">
+              <span class="formula-math">串联：R<sub>总</sub> = R<sub>1</sub> + R<sub>2</sub>， <span class="frac"><span class="num">U<sub>1</sub></span><span class="den">U<sub>2</sub></span></span> = <span class="frac"><span class="num">R<sub>1</sub></span><span class="den">R<sub>2</sub></span></span></span>
+              <span class="formula-note">串联分压（正比），越串越大</span>
+            </div>
+            <div class="formula-pill">
+              <span class="formula-math">并联：<span class="frac"><span class="num">1</span><span class="den">R<sub>总</sub></span></span> = <span class="frac"><span class="num">1</span><span class="den">R<sub>1</sub></span></span> + <span class="frac"><span class="num">1</span><span class="den">R<sub>2</sub></span></span>， <span class="frac"><span class="num">I<sub>1</sub></span><span class="den">I<sub>2</sub></span></span> = <span class="frac"><span class="num">R<sub>2</sub></span><span class="den">R<sub>1</sub></span></span></span>
+              <span class="formula-note">并联分流（反比），越并越小（R<sub>总</sub> = R₁R₂/(R₁+R₂)）</span>
+            </div>
+          </div>
+
+          <div class="callout callout-adv">
+            <div class="callout-title">🚀 【提高必考】动态电路 &amp; 敏感电阻（压敏/热敏/气敏）解题四步法</div>
+            <ul>
+              <li><strong>第 1 步（去表看结构）</strong>：电流表看作导线，电压表看作断路，明确是串联还是并联，再确定每个电表测谁。</li>
+              <li><strong>第 2 步（串联动态口诀）</strong>：滑片移动使 R<sub>滑</sub> 增大 → R<sub>总</sub> 增大 → 电流 I <strong>减小</strong> → 定值电阻电压 U<sub>定</sub> = IR<sub>定</sub> <strong>减小</strong> → 变阻器电压 U<sub>滑</sub> = U - U<sub>定</sub> <strong>增大</strong>（记住：<strong>“阻大压大，同向变化”</strong>！）。</li>
+              <li><strong>第 3 步（比值题绝杀技巧）</strong>：在 R<sub>1</sub> 与 R<sub>滑</sub> 串联中：
+                <br/>• <code>U₁ / I</code> = <span class="cloze">R₁（不变！）</span>；
+                <br/>• <code>U<sub>滑</sub> / I</code> = <span class="cloze">R<sub>滑</sub>（随滑片变！）</span>；
+                <br/>• <code>|ΔU<sub>滑</sub> / ΔI|</code> = <code>|ΔU₁ / ΔI|</code> = <span class="cloze">R₁（定值电阻的阻值，永远不变！！）</span>（陕西延安期末压轴选择最爱考！）。</li>
+              <li><strong>第 4 步（安全取值范围 / 极值问题）</strong>：
+                <br/>• <strong>最大电流 I<sub>max</sub>（对应 R<sub>滑min</sub>）</strong>：取「电流表量程、变阻器允许最大电流、灯泡额定电流、定值电阻电压表量程对应电流」中的<span class="cloze">最小值</span>！
+                <br/>• <strong>最小电流 I<sub>min</sub>（对应 R<sub>滑max</sub>）</strong>：由「变阻器两端电压表最大量程 U<sub>Vmax</sub>」或「变阻器最大阻值」决定！</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- ==================== CHAPTER 15: ELECTRIC WORK & HEAT ==================== -->
+      <section class="chapter-section" id="ch15">
+        <div class="chapter-header">
+          <h3>第六模块 · 第十五章 电功和电热（压轴大题大本营！）</h3>
+          <span class="chapter-meta">对应目录：45–51 节 ｜ 预计期末分值：20–26 分</span>
+        </div>
+
+        <!-- Topic 18: Electric Energy & Meter -->
+        <article class="topic-card" id="t-elecwork" data-priority="p2" data-tags="电能表 电功 W=UIt 千瓦时 度">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p2">🟠 重点掌握 ★★☆</span>
+                <span class="topic-title">18. 电能表与电功</span>
+                <span class="folder-tag">45 电能表与电功</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-elecwork" /> 已掌握</label>
+          </div>
+
+          <div class="formula-bar">
+            <div class="formula-pill">
+              <span class="formula-math">W = U · I · t = P · t</span>
+              <span class="formula-note">普遍适用公式！</span>
+            </div>
+            <div class="formula-pill">
+              <span class="formula-math">1 kW·h = 1 度 = 3.6 × 10<sup>6</sup> J</span>
+              <span class="formula-note">必背单位换算</span>
+            </div>
+            <div class="formula-pill">
+              <span class="formula-math">W = <span class="frac"><span class="num">n</span><span class="den">N</span></span> kW·h</span>
+              <span class="formula-note">电能表转盘/脉冲测电能与电功率</span>
+            </div>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>📟 电能表铭牌四大必考参数</h4>
+              <ul>
+                <li><strong>读数规则</strong>：最后一位红色框是<span class="cloze">小数位（0.1 kW·h）</span>！月末减月初即本月用电量。</li>
+                <li><strong>220 V</strong>：额定工作电压；<strong>10(20) A</strong>：标定电流 10 A，额定最大电流 20 A（电路总功率上限 P<sub>max</sub> = 220 V × 20 A = <span class="cloze">4400 W</span>！）。</li>
+                <li><strong>3000 r/(kW·h) 或 1600 imp/(kW·h)</strong>：每消耗 1 kW·h 电能，转盘转 3000 圈（或指示灯闪烁 1600 次）。</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>⚡ 电能表测单台用电器实际功率步骤</h4>
+              <ul>
+                <li>① 关闭家中<strong>其他所有用电器</strong>，只让待测用电器单独工作；</li>
+                <li>② 用停表测出 t 秒内转盘转过 n 圈；</li>
+                <li>③ 消耗电能 W = (n / N) kW·h = (n / N) × 3.6×10<sup>6</sup> J；</li>
+                <li>④ 实际功率 <strong>P = W / t</strong>（若用 kW·h，t 必须化成<strong>小时 h</strong>，结果单位是 <strong>kW</strong>！）。</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Topic 19: Electric Power & Multi-gear Appliances -->
+        <article class="topic-card" id="t-elecpower" data-priority="p3" data-tags="exp adv 电功率 额定功率 实际功率 测小灯泡功率 多挡位 高温挡 低温挡">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p3">🔴 核心必考 ★★★</span>
+                <span class="topic-title">19. 电功率 · 测灯泡功率与多挡位压轴大题</span>
+                <span class="folder-tag">46【基础】/ 47【提高】电功率</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-elecpower" /> 已掌握</label>
+          </div>
+
+          <div class="formula-bar">
+            <div class="formula-pill">
+              <span class="formula-math">P = <span class="frac"><span class="num">W</span><span class="den">t</span></span> = U · I</span>
+              <span class="formula-note">定义式与通用计算式（适合一切电路）</span>
+            </div>
+            <div class="formula-pill">
+              <span class="formula-math">P = I<sup>2</sup>R = <span class="frac"><span class="num">U<sup>2</sup></span><span class="den">R</span></span></span>
+              <span class="formula-note">仅限纯电阻电路！（串联多用 I²R，并联/家庭多用 U²/R）</span>
+            </div>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>💡 额定功率 vs 实际功率（灯泡亮度必考）</h4>
+              <ul>
+                <li><strong>灯泡亮度取决于<span class="cloze">实际功率 P<sub>实</sub></span></strong>，与额定功率无直接关系！</li>
+                <li><strong>铭牌解读</strong>（如“220V 40W”）：先求电阻 <strong>R = U<sub>额</sub><sup>2</sup> / P<sub>额</sub></strong>，再求额定电流 <strong>I<sub>额</sub> = P<sub>额</sub> / U<sub>额</sub></strong>。</li>
+                <li><strong>电压减半，功率变四分之一</strong>：若 R 不变，P<sub>实</sub> / P<sub>额</sub> = (U<sub>实</sub> / U<sub>额</sub>)<sup>2</sup>。</li>
+                <li><strong>两灯串并联比亮暗</strong>：额定电压相同时，P<sub>额</sub> 大的电阻<strong>小</strong> → <strong>并联</strong>接入时 P<sub>额</sub> 大的亮；<strong>串联</strong>接入时由 P = I<sup>2</sup>R 知电阻大的（即<span class="cloze">P<sub>额</sub> 小的</span>）反而更亮！</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>🧪 必考实验：测量小灯泡的电功率</h4>
+              <ul>
+                <li><strong>原理</strong>：P = UI。</li>
+                <li><strong>操作要点</strong>：测额定功率时，移动滑片眼睛盯着<strong>电压表</strong>，使其示数等于 U<sub>额</sub>，读电流表算 P<sub>额</sub>。</li>
+                <li><strong>不能求平均值</strong>：不同电压下小灯泡的实际功率不同，多次测量是为了比较不同电压下的实际功率与亮度关系。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="diagram-box">
+            <svg viewBox="0 0 620 155" width="580" aria-label="多挡位电热器两大经典电路模型">
+              <rect x="0" y="0" width="620" height="155" fill="#f8fafc" rx="8"/>
+              <!-- Model 1: Series + Short switch -->
+              <text x="155" y="20" font-size="13" font-weight="700" fill="#b91c1c" text-anchor="middle">模型一：串联短路型（最常考！）</text>
+              <line x1="35" y1="65" x2="75" y2="65" stroke="#0f172a" stroke-width="2"/>
+              <rect x="75" y="54" width="65" height="22" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+              <text x="107" y="69" font-size="12" font-weight="700" fill="#991b1b" text-anchor="middle">R₁</text>
+              <line x1="140" y1="65" x2="175" y2="65" stroke="#0f172a" stroke-width="2"/>
+              <rect x="175" y="54" width="65" height="22" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+              <text x="207" y="69" font-size="12" font-weight="700" fill="#1e3a8a" text-anchor="middle">R₂</text>
+              <line x1="240" y1="65" x2="275" y2="65" stroke="#0f172a" stroke-width="2"/>
+              <!-- Short switch S across R2 -->
+              <line x1="160" y1="65" x2="160" y2="105" stroke="#0f172a" stroke-width="1.8"/>
+              <line x1="255" y1="65" x2="255" y2="105" stroke="#0f172a" stroke-width="1.8"/>
+              <line x1="160" y1="105" x2="195" y2="105" stroke="#0f172a" stroke-width="1.8"/>
+              <line x1="225" y1="105" x2="255" y2="105" stroke="#0f172a" stroke-width="1.8"/>
+              <line x1="195" y1="105" x2="222" y2="92" stroke="#dc2626" stroke-width="2.2"/>
+              <text x="208" y="122" font-size="11.5" font-weight="700" fill="#dc2626" text-anchor="middle">温控开关 S</text>
+              <text x="155" y="143" font-size="11.5" fill="#334155" text-anchor="middle">S闭合(仅R₁): 高温挡 P=U²/R₁ ｜ S断开(R₁+R₂): 保温挡</text>
+
+              <line x1="310" y1="12" x2="310" y2="145" stroke="#cbd5e1" stroke-dasharray="4,4"/>
+
+              <!-- Model 2: Parallel branches -->
+              <text x="465" y="20" font-size="13" font-weight="700" fill="#1d4ed8" text-anchor="middle">模型二：并联支路型（电饭煲/电热水壶）</text>
+              <line x1="340" y1="75" x2="380" y2="75" stroke="#0f172a" stroke-width="2"/>
+              <line x1="380" y1="48" x2="380" y2="102" stroke="#0f172a" stroke-width="2"/>
+              <!-- Top branch R1 -->
+              <line x1="380" y1="48" x2="430" y2="48" stroke="#0f172a" stroke-width="2"/>
+              <rect x="430" y="37" width="65" height="22" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+              <text x="462" y="52" font-size="12" font-weight="700" fill="#991b1b" text-anchor="middle">R₁</text>
+              <line x1="495" y1="48" x2="555" y2="48" stroke="#0f172a" stroke-width="2"/>
+              <!-- Bottom branch S2 + R2 -->
+              <line x1="380" y1="102" x2="405" y2="102" stroke="#0f172a" stroke-width="2"/>
+              <line x1="405" y1="102" x2="428" y2="90" stroke="#1d4ed8" stroke-width="2.2"/>
+              <text x="415" y="118" font-size="11" font-weight="700" fill="#1d4ed8">S₂</text>
+              <line x1="432" y1="102" x2="455" y2="102" stroke="#0f172a" stroke-width="2"/>
+              <rect x="455" y="91" width="65" height="22" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+              <text x="487" y="106" font-size="12" font-weight="700" fill="#1e3a8a" text-anchor="middle">R₂</text>
+              <line x1="520" y1="102" x2="555" y2="102" stroke="#0f172a" stroke-width="2"/>
+              <line x1="555" y1="48" x2="555" y2="102" stroke="#0f172a" stroke-width="2"/>
+              <line x1="555" y1="75" x2="590" y2="75" stroke="#0f172a" stroke-width="2"/>
+              <text x="465" y="143" font-size="11.5" fill="#334155" text-anchor="middle">S₂闭合(R₁//R₂): 高温挡 P=P₁+P₂ ｜ S₂断开(仅R₁): 保温挡</text>
+            </svg>
+            <div class="diagram-caption">图6-1 陕西期末压轴大题王牌题型：多挡位电热器判定唯一心法 —— U=220V 一定，由 P = U²/R<sub>总</sub> 知：<strong>电阻越小，功率越大（高温挡）！</strong></div>
+          </div>
+        </article>
+
+        <!-- Topic 20: Joule's Law & Household Safety -->
+        <article class="topic-card" id="t-joule" data-priority="p3" data-tags="exp adv 焦耳定律 电热器 非纯电阻 电动机 家庭电路 安全用电 测电笔">
+          <div class="topic-head">
+            <div class="topic-title-wrap">
+              <div class="topic-title-row">
+                <span class="priority-badge badge-p3">🔴 核心必考 ★★★</span>
+                <span class="topic-title">20. 焦耳定律与家庭电路安全用电</span>
+                <span class="folder-tag">48-49 电热器·热效应 ｜ 50 家庭电路安全用电 ｜ 51 全章复习</span>
+              </div>
+            </div>
+            <label class="master-check"><input type="checkbox" data-id="t-joule" /> 已掌握</label>
+          </div>
+
+          <div class="formula-bar">
+            <div class="formula-pill">
+              <span class="formula-math">Q = I<sup>2</sup> · R · t</span>
+              <span class="formula-note">焦耳定律（计算任何导体发热的通用公式！）</span>
+            </div>
+            <div class="formula-pill">
+              <span class="formula-math">纯电阻：Q = W = UIt = <span class="frac"><span class="num">U<sup>2</sup></span><span class="den">R</span></span>t</span>
+              <span class="formula-note">非纯电阻（电动机）：W = UIt = W<sub>机</sub> + I²Rt（W &gt; Q）</span>
+            </div>
+          </div>
+
+          <div class="callout callout-exp">
+            <div class="callout-title">🧪 必考实验：探究电流通过导体产生热量的影响因素（U形管液面高度差 / 温度计）</div>
+            <ul>
+              <li><strong>转换法</strong>：通过<span class="cloze">U 形管液面高度差</span>（密封空气受热膨胀）或<span class="cloze">煤油温度计示数变化</span>反映电热多少（选煤油是因为煤油比热容小且绝缘）。</li>
+              <li><strong>探 Q 与 R 关系</strong>：两不同电阻<strong>串联</strong>（控制电流 I 和时间 t 相同）→ 电阻大的产热多（解释“电炉丝热得发红而导线几乎不热”！）。</li>
+              <li><strong>探 Q 与 I 关系</strong>：右侧容器外部<strong>并联一个相同电阻</strong>进行分流，使容器内两相同电阻电流比为 2:1 → 电流大的产热多（且为 4 倍关系！）。</li>
+            </ul>
+          </div>
+
+          <div class="diagram-box">
+            <svg viewBox="0 0 640 165" width="600" aria-label="家庭电路标准安全接线图">
+              <rect x="0" y="0" width="640" height="165" fill="#f8fafc" rx="8"/>
+              <!-- Three main lines -->
+              <line x1="25" y1="30" x2="615" y2="30" stroke="#dc2626" stroke-width="2.6"/>
+              <text x="55" y="22" font-size="12" font-weight="700" fill="#dc2626">火线 (L · 220V)</text>
+              <line x1="25" y1="56" x2="615" y2="56" stroke="#2563eb" stroke-width="2.4"/>
+              <text x="55" y="49" font-size="12" font-weight="700" fill="#2563eb">零线 (N · 0V)</text>
+              <line x1="25" y1="82" x2="615" y2="82" stroke="#16a34a" stroke-width="2.2" stroke-dasharray="6,3"/>
+              <text x="55" y="75" font-size="12" font-weight="700" fill="#16a34a">地线 (PE · 接地)</text>
+
+              <!-- Switch + Screw Bulb -->
+              <line x1="230" y1="30" x2="230" y2="112" stroke="#dc2626" stroke-width="2"/>
+              <circle cx="230" cy="30" r="3.5" fill="#dc2626"/>
+              <line x1="230" y1="112" x2="255" y2="98" stroke="#0f172a" stroke-width="2.2"/>
+              <text x="242" y="130" font-size="11.5" font-weight="700" fill="#dc2626" text-anchor="middle">开关接火线!</text>
+              <line x1="260" y1="112" x2="310" y2="112" stroke="#dc2626" stroke-width="2"/>
+              <!-- Bulb -->
+              <circle cx="325" cy="112" r="15" fill="#fef08a" stroke="#ca8a04" stroke-width="2"/>
+              <text x="325" y="116" font-size="11" font-weight="700" fill="#854d0e" text-anchor="middle">灯</text>
+              <text x="325" y="143" font-size="11" fill="#334155" text-anchor="middle">尾部接火 · 螺旋接零</text>
+              <line x1="340" y1="112" x2="365" y2="112" stroke="#2563eb" stroke-width="2"/>
+              <line x1="365" y1="112" x2="365" y2="56" stroke="#2563eb" stroke-width="2"/>
+              <circle cx="365" cy="56" r="3.5" fill="#2563eb"/>
+
+              <!-- 3-hole Socket -->
+              <rect x="460" y="96" width="110" height="52" rx="6" fill="#fff" stroke="#334155" stroke-width="2"/>
+              <!-- Top hole E -->
+              <rect x="511" y="103" width="8" height="12" fill="#16a34a"/>
+              <line x1="515" y1="103" x2="515" y2="82" stroke="#16a34a" stroke-width="2"/>
+              <circle cx="515" cy="82" r="3.5" fill="#16a34a"/>
+              <!-- Left hole N -->
+              <rect x="480" y="122" width="10" height="8" fill="#2563eb"/>
+              <line x1="485" y1="122" x2="485" y2="56" stroke="#2563eb" stroke-width="2"/>
+              <circle cx="485" cy="56" r="3.5" fill="#2563eb"/>
+              <!-- Right hole L -->
+              <rect x="540" y="122" width="10" height="8" fill="#dc2626"/>
+              <line x1="545" y1="122" x2="545" y2="30" stroke="#dc2626" stroke-width="2"/>
+              <circle cx="545" cy="30" r="3.5" fill="#dc2626"/>
+              <text x="515" y="160" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle">三孔插座：左零 · 右火 · 上接地</text>
+            </svg>
+            <div class="diagram-caption">图6-2 家庭电路作图必背规则（进户顺序：进户线 → 电能表 → 总开关 → 保险装置 → 插座与电灯）</div>
+          </div>
+
+          <div class="kp-grid">
+            <div class="kp-box">
+              <h4>🏠 家庭电路必考细节与故障诊断</h4>
+              <ul>
+                <li><strong>测电笔使用</strong>：手必须接触<span class="cloze">笔尾金属体</span>（绝不能碰笔尖金属体！）；接触火线氖管发光，接触零线不发光（内部串联超大阻值电阻，电流极小不伤人）。</li>
+                <li><strong>保险丝</strong>：由<strong>电阻率大、熔点低</strong>的铅锑合金制成，<strong>严禁用铜丝/铁丝代替</strong>！</li>
+                <li><strong>空气开关跳闸（电流过大）两大原因</strong>：① <span class="cloze">发生短路</span>；② <span class="cloze">用电器总功率过大</span>。</li>
+                <li><strong>进户零线断路特征（高频！）</strong>：灯不亮，但用测电笔测开关、灯座两端、插座左右孔，<strong>氖管全部发光</strong>！</li>
+              </ul>
+            </div>
+            <div class="kp-box">
+              <h4>⚠️ 安全用电与非纯电阻防坑</h4>
+              <ul>
+                <li><strong>有金属外壳的用电器</strong>（冰箱、洗衣机、电水壶）：必须使用<strong>三脚插头</strong>（最长的上脚把金属外壳接地，防止外壳带电触电）。</li>
+                <li><strong>触电急救</strong>：先<span class="cloze">切断电源</span>（或用干燥木棒挑开电线），严禁直接用手拉人！</li>
+                <li><strong>电动机计算防坑</strong>：额定电压 U、电流 I、线圈电阻 R → 消耗电功率 <strong>P<sub>总</sub> = UI</strong>，发热功率 <strong>P<sub>热</sub> = I<sup>2</sup>R</strong>，输出机械功率 <strong>P<sub>机</sub> = UI - I<sup>2</sup>R</strong>，<strong>绝不能用 U<sup>2</sup>/R！</strong></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- ==================== FORMULA CHEAT SHEET ==================== -->
+      <section class="chapter-section" id="formula-sheet">
+        <div class="chapter-header" style="border-left-color: #0284c7;">
+          <h3>📐 考前 10 分钟 · 全学期核心公式速查表</h3>
+          <span class="chapter-meta">覆盖力、热、电全部计算公式与单位换算</span>
+        </div>
+
+        <div class="formula-sheet-grid">
+          <div class="formula-group">
+            <h4>一、简单机械与功（第十一章）</h4>
+            <ul style="padding-left:18px; font-size:13.8px; color:var(--ink-secondary); line-height:1.9;">
+              <li>杠杆平衡：<strong>F<sub>1</sub>l<sub>1</sub> = F<sub>2</sub>l<sub>2</sub></strong></li>
+              <li>滑轮组：<strong>F = (G<sub>物</sub> + G<sub>动</sub>) / n</strong>；<strong>s = nh</strong>；<strong>v<sub>绳</sub> = nv<sub>物</sub></strong></li>
+              <li>功：<strong>W = Fs = Gh</strong>（1 J = 1 N·m）</li>
+              <li>功率：<strong>P = W/t = Fv</strong>（1 m/s = 3.6 km/h）</li>
+              <li>机械效率：<strong>η = W<sub>有</sub> / W<sub>总</sub> × 100%</strong>；滑轮组 <strong>η = G/(nF)</strong>；斜面 <strong>η = Gh/(Fs)</strong></li>
+            </ul>
+          </div>
+
+          <div class="formula-group">
+            <h4>二、机械能与内能（第十二章）</h4>
+            <ul style="padding-left:18px; font-size:13.8px; color:var(--ink-secondary); line-height:1.9;">
+              <li>吸放热：<strong>Q = cmΔt</strong>（c<sub>水</sub> = 4.2×10<sup>3</sup> J/(kg·℃)）</li>
+              <li>热平衡：<strong>Q<sub>吸</sub> = Q<sub>放</sub></strong></li>
+              <li>燃料放热：<strong>Q<sub>放</sub> = mq</strong>（固液）或 <strong>Q<sub>放</sub> = Vq</strong>（气体）</li>
+              <li>热机效率：<strong>η = W<sub>有</sub> / Q<sub>放</sub> = Fs / (mq)</strong></li>
+              <li>四冲程比：<strong>1 循环 = 4 冲程 = 2 转 = 1 次做功</strong></li>
+            </ul>
+          </div>
+
+          <div class="formula-group">
+            <h4>三、电路与欧姆定律（十三、十四章）</h4>
+            <ul style="padding-left:18px; font-size:13.8px; color:var(--ink-secondary); line-height:1.9;">
+              <li>欧姆定律：<strong>I = U/R</strong>，U = IR，R = U/I</li>
+              <li>串联规律：<strong>I = I<sub>1</sub> = I<sub>2</sub></strong>，<strong>U = U<sub>1</sub> + U<sub>2</sub></strong>，<strong>R = R<sub>1</sub> + R<sub>2</sub></strong>，U<sub>1</sub>/U<sub>2</sub> = R<sub>1</sub>/R<sub>2</sub></li>
+              <li>并联规律：<strong>I = I<sub>1</sub> + I<sub>2</sub></strong>，<strong>U = U<sub>1</sub> = U<sub>2</sub></strong>，<strong>R = R<sub>1</sub>R<sub>2</sub>/(R<sub>1</sub>+R<sub>2</sub>)</strong>，I<sub>1</sub>/I<sub>2</sub> = R<sub>2</sub>/R<sub>1</sub></li>
+              <li>动态斜率：<strong>|ΔU<sub>滑</sub> / ΔI| = R<sub>定</sub></strong></li>
+            </ul>
+          </div>
+
+          <div class="formula-group">
+            <h4>四、电功、电功率与电热（第十五章）</h4>
+            <ul style="padding-left:18px; font-size:13.8px; color:var(--ink-secondary); line-height:1.9;">
+              <li>电功：<strong>W = UIt = Pt</strong>；<strong>1 kW·h = 3.6×10<sup>6</sup> J</strong>；电能表 <strong>W = (n/N) kW·h</strong></li>
+              <li>电功率：<strong>P = W/t = UI</strong>；纯电阻 <strong>P = I<sup>2</sup>R = U<sup>2</sup>/R</strong></li>
+              <li>焦耳定律：<strong>Q = I<sup>2</sup>Rt</strong>（纯电阻 Q = W）</li>
+              <li>串并联电功率比：串联 <strong>P<sub>1</sub>/P<sub>2</sub> = R<sub>1</sub>/R<sub>2</sub></strong>；并联 <strong>P<sub>1</sub>/P<sub>2</sub> = R<sub>2</sub>/R<sub>1</sub></strong></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== INTERACTIVE QUIZ ==================== -->
+      <section class="chapter-section no-print" id="quiz-section">
+        <div class="chapter-header" style="border-left-color: #16a34a;">
+          <h3>📝 延安初三物理 · 期末高频易错自测（12题）</h3>
+          <span class="chapter-meta" id="quizScore">当前得分：0 / 12（点击选项立即批改）</span>
+        </div>
+
+        <div class="quiz-card" id="quizContainer"></div>
+      </section>
+
+      <footer>
+        陕西省延安市初三（苏科版九年级上册）物理期末复习全攻略 · 祝期末考出理想成绩！🎯
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // 1. Progress Persistence (localStorage)
+    const STORAGE_KEY = 'yanan_g9_physics_mastered_v1';
+    const checkboxes = Array.from(document.querySelectorAll('.master-check input[type="checkbox"]'));
+    const progressText = document.getElementById('progressText');
+    const progressFill = document.getElementById('progressFill');
+
+    function loadProgress() {
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch (e) {}
+      checkboxes.forEach(cb => {
+        const id = cb.dataset.id;
+        cb.checked = !!saved[id];
+        syncCardState(cb);
+      });
+      updateProgressBar();
+    }
+
+    function saveProgress() {
+      const data = {};
+      checkboxes.forEach(cb => { if (cb.checked) data[cb.dataset.id] = true; });
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); } catch (e) {}
+    }
+
+    function syncCardState(cb) {
+      const card = document.getElementById(cb.dataset.id);
+      if (card) card.classList.toggle('mastered', cb.checked);
+      const navLink = document.querySelector(`.nav-link[href="#${cb.dataset.id}"]`);
+      if (navLink) navLink.classList.toggle('done', cb.checked);
+    }
+
+    function updateProgressBar() {
+      const total = checkboxes.length;
+      const done = checkboxes.filter(cb => cb.checked).length;
+      progressText.textContent = `${done} / ${total}`;
+      progressFill.style.width = `${Math.round((done / total) * 100)}%`;
+    }
+
+    checkboxes.forEach(cb => {
+      cb.addEventListener('change', () => {
+        syncCardState(cb);
+        updateProgressBar();
+        saveProgress();
+      });
+    });
+
+    // 2. Priority / Tag Filter & Live Search
+    const filterButtons = Array.from(document.querySelectorAll('.filter-bar .btn[data-filter]'));
+    const topicCards = Array.from(document.querySelectorAll('.topic-card'));
+    const searchInput = document.getElementById('searchInput');
+    let activeFilter = 'all';
+
+    function applyFilterAndSearch() {
+      const q = searchInput.value.trim().toLowerCase();
+      topicCards.forEach(card => {
+        const prio = card.dataset.priority || '';
+        const tags = (card.dataset.tags || '').toLowerCase();
+        const text = card.textContent.toLowerCase();
+
+        let matchFilter = true;
+        if (activeFilter === 'p3' || activeFilter === 'p2' || activeFilter === 'p1') {
+          matchFilter = prio === activeFilter;
+        } else if (activeFilter === 'exp') {
+          matchFilter = tags.includes('exp');
+        } else if (activeFilter === 'adv') {
+          matchFilter = tags.includes('adv');
+        }
+
+        const matchSearch = !q || text.includes(q) || tags.includes(q);
+        card.classList.toggle('hidden-card', !(matchFilter && matchSearch));
+      });
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeFilter = btn.dataset.filter;
+        applyFilterAndSearch();
+      });
+    });
+
+    searchInput.addEventListener('input', applyFilterAndSearch);
+
+    // 3. Cloze / Memorize Mode
+    const btnMemo = document.getElementById('btnMemo');
+    btnMemo.addEventListener('click', () => {
+      const on = document.body.classList.toggle('memo-mode');
+      btnMemo.classList.toggle('active', on);
+      btnMemo.textContent = on ? '👁️ 退出挖空模式（点击黑块翻开）' : '🧠 背诵挖空模式';
+      if (!on) {
+        document.querySelectorAll('.cloze.revealed').forEach(el => el.classList.remove('revealed'));
+      }
+    });
+
+    document.addEventListener('click', e => {
+      if (document.body.classList.contains('memo-mode') && e.target.classList.contains('cloze')) {
+        e.target.classList.toggle('revealed');
+      }
+    });
+
+    // 4. Interactive Quiz Data (12 High-Frequency Shaanxi Yan'an Final Exam Questions)
+    const quizData = [
+      {
+        q: '1.【杠杆】使用下列工具正常干活时，属于费力杠杆的是（  ）',
+        opts: ['A. 羊角锤拔钉子', 'B. 核桃夹夹核桃', 'C. 筷子夹菜', 'D. 钢丝钳剪铁丝'],
+        ans: 2,
+        exp: '筷子使用时动力臂小于阻力臂，属于费力杠杆（费力但省距离）；羊角锤、核桃夹、钢丝钳均为省力杠杆。'
+      },
+      {
+        q: '2.【机械效率】关于功率和机械效率，下列说法正确的是（  ）',
+        opts: ['A. 机械效率越高，功率一定越大', 'B. 做功越多的机械，机械效率越高', 'C. 同一滑轮组提起的重物越重，机械效率越高', 'D. 改进结构可以使机械效率达到 100%'],
+        ans: 2,
+        exp: '功率反映做功快慢，机械效率反映有用功占总功比例，二者无关；实际机械必有额外功，η 恒小于 100%；增大物重可增大有用功占比，提高机械效率。'
+      },
+      {
+        q: '3.【内能与热量】关于温度、热量和内能，下列说法正确的是（  ）',
+        opts: ['A. 0℃ 的冰块没有内能', 'B. 物体温度升高，内能一定增加', 'C. 物体吸收热量，温度一定升高', 'D. 温度高的物体含有的热量多'],
+        ans: 1,
+        exp: '一切物体在任何温度下都有内能（A错）；晶体熔化/水沸腾吸热但温度不变（C错）；热量是过程量，不能说“含有”（D错）；同一物体温度升高，分子动能增大，内能一定增加（B对）。'
+      },
+      {
+        q: '4.【热机转速】某单缸四冲程汽油机飞轮转速为 1800 r/min，则该汽油机每秒对外做功次数和完成冲程数为（  ）',
+        opts: ['A. 15次，60个冲程', 'B. 30次，60个冲程', 'C. 15次，30个冲程', 'D. 30次，120个冲程'],
+        ans: 0,
+        exp: '先换算为每秒转速：1800 ÷ 60 = 30 r/s。因为 1 循环 = 2 转 = 4 冲程 = 1 次做功，所以每秒做功 30÷2 = 15 次，完成 15×4 = 60 个冲程！'
+      },
+      {
+        q: '5.【比热容陷阱】1 标准大气压下，质量为 2 kg、初温 30℃ 的水吸收 6.72×10⁵ J 热量后，水的末温为（c水=4.2×10³ J/(kg·℃)）（  ）',
+        opts: ['A. 80℃', 'B. 110℃', 'C. 100℃', 'D. 90℃'],
+        ans: 2,
+        exp: 'Δt = Q/(cm) = 6.72×10⁵ / (4.2×10³ × 2) = 80℃，理论末温 30+80 = 110℃，但标准大气压下水沸点为 100℃，沸腾后温度不变，故末温是 100℃！'
+      },
+      {
+        q: '6.【电路识别】家用电吹风有“冷风”和“热风”两挡，要求只吹冷风时仅电动机工作，吹热风时电动机与电热丝同时工作，绝不允许只发热不吹风，则电动机与电热丝应（  ）',
+        opts: ['A. 串联，只用一个开关', 'B. 并联，干路开关控整体，支路开关控电热丝', 'C. 并联，支路开关只控电动机', 'D. 串联，开关与电热丝并联'],
+        ans: 1,
+        exp: '冷风与热风互不干扰且不能只发热不吹风：必须并联，干路总开关控制整个电路（先保证电机转），另一开关只串联在电热丝支路中。'
+      },
+      {
+        q: '7.【串联故障】L₁ 和 L₂ 串联，电压表测 L₁ 两端电压。闭合开关后两灯都不亮，电流表无示数，电压表示数接近电源电压，故障可能是（  ）',
+        opts: ['A. L₁ 短路', 'B. L₂ 断路', 'C. L₁ 断路', 'D. L₂ 短路'],
+        ans: 2,
+        exp: '电流表无示数说明是断路；电压表有示数接近电源电压，说明电压表通过 L₂ 连通了电源两极，即电压表并联对象 L₁ 断路（表内断路）！'
+      },
+      {
+        q: '8.【欧姆定律概念】由欧姆定律公式 I = U/R 变形得 R = U/I，对此理解正确的是（  ）',
+        opts: ['A. 导体电阻与两端电压成正比', 'B. 导体电阻与通过电流成反比', 'C. 导体两端电压为 0 时，电阻也为 0', 'D. 导体电阻可由 U/I 计算，但与 U、I 无关'],
+        ans: 3,
+        exp: '电阻是导体本身的属性，由材料、长度、横截面积和温度决定，R = U/I 只是计算式，不是决定式！'
+      },
+      {
+        q: '9.【动态电路比值】定值电阻 R₁ 与滑动变阻器 R₂ 串联，电流表测电路电流，电压表 V₂ 测 R₂ 两端电压。滑片移动过程中，|ΔU₂ / ΔI| 的值（  ）',
+        opts: ['A. 变大', 'B. 变小', 'C. 不变，等于 R₁', 'D. 不变，等于 R₂'],
+        ans: 2,
+        exp: '因为 U₁ + U₂ = U源（定值），所以 |ΔU₂| = |ΔU₁|，因此 |ΔU₂ / ΔI| = |ΔU₁ / ΔI| = R₁（定值电阻阻值），始终保持不变！'
+      },
+      {
+        q: '10.【电功率比亮暗】将标有“220V 100W”的甲灯和“220V 40W”的乙灯串联接入 220V 家庭电路中（不计灯丝电阻变化），则（  ）',
+        opts: ['A. 甲灯更亮', 'B. 乙灯更亮', 'C. 两灯一样亮', 'D. 两灯均正常发光'],
+        ans: 1,
+        exp: '由 R = U²/P 可知，额定电压相同时，乙灯额定功率小，电阻反而更大（R乙 > R甲）。串联时电流 I 相等，由 P实 = I²R 可知乙灯实际功率更大，所以乙灯更亮！'
+      },
+      {
+        q: '11.【非纯电阻】一台额定电压 220V 的电风扇，线圈电阻为 4Ω，正常工作时电流为 0.5A，则它工作 1 min 产生的热量为（  ）',
+        opts: ['A. 6600 J', 'B. 60 J', 'C. 726000 J', 'D. 110 J'],
+        ans: 1,
+        exp: '电风扇是非纯电阻用电器，求发热只能用焦耳定律 Q = I²Rt = (0.5)² × 4 × 60 = 60 J！绝不能用 UIt（6600 J 是消耗总电能）或 U²t/R！'
+      },
+      {
+        q: '12.【家庭电路】关于家庭电路与安全用电，下列说法正确的是（  ）',
+        opts: ['A. 控制电灯的开关应接在零线和电灯之间', 'B. 保险丝熔断后可用较粗的铜丝临时替代', 'C. 三孔插座的接线原则是“左零右火上接地”', 'D. 使用测电笔时，手不能接触笔尾金属体'],
+        ans: 2,
+        exp: '开关必须接在火线和电灯之间（A错）；严禁用铜丝代替保险丝（B错）；使用测电笔手必须接触笔尾金属体（D错）；三孔插座为“左零右火上接地”（C对）。'
+      }
+    ];
+
+    const quizContainer = document.getElementById('quizContainer');
+    const quizScore = document.getElementById('quizScore');
+    const answered = new Map();
+
+    quizData.forEach((item, idx) => {
+      const box = document.createElement('div');
+      box.className = 'quiz-item';
+      box.innerHTML = `
+        <div class="quiz-q">${item.q}</div>
+        <div class="quiz-options">
+          ${item.opts.map((opt, oi) => `<button class="quiz-opt" data-qi="${idx}" data-oi="${oi}">${opt}</button>`).join('')}
+        </div>
+        <div class="quiz-exp" id="qexp-${idx}"><strong>解析：</strong>${item.exp}</div>
+      `;
+      quizContainer.appendChild(box);
+    });
+
+    quizContainer.addEventListener('click', e => {
+      const btn = e.target.closest('.quiz-opt');
+      if (!btn) return;
+      const qi = Number(btn.dataset.qi);
+      const oi = Number(btn.dataset.oi);
+      if (answered.has(qi)) return;
+
+      const item = quizData[qi];
+      const isRight = oi === item.ans;
+      answered.set(qi, isRight);
+
+      const siblings = btn.parentElement.querySelectorAll('.quiz-opt');
+      siblings.forEach((b, i) => {
+        if (i === item.ans) b.classList.add('correct');
+        else if (i === oi && !isRight) b.classList.add('wrong');
+      });
+
+      document.getElementById(`qexp-${qi}`).classList.add('show');
+      const correctCount = Array.from(answered.values()).filter(Boolean).length;
+      quizScore.textContent = `当前得分：${correctCount} / ${quizData.length}（已答 ${answered.size} 题）`;
+    });
+
+    // Init
+    loadProgress();
+  </script>
+</body>
+</html>
